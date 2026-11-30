@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 29 Nov 2026 04:21:15 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 04:53:23 GMT</lastBuildDate>
   <item>
-    <title>Claude-BugHunter：85 项技能的红队漏洞挖掘工具包</title>
+    <title>Claude-BugHunter：85 项 Claude Code 技能包，面向漏洞挖掘</title>
     <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>开源红队技能包，覆盖漏洞挖掘全流程，可直接用于 Claude Code 实战。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
+    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>把 Claude Code 变成红队工具链，安全从业者可直接复用其技能与命令。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
+  </item>
+  <item>
+    <title>因使用 Gemini，Google 账号被封？</title>
+    <link>https://twitter.com/complex_maths/status/2126864616538165581</link>
+    <guid isPermaLink="false">twitter.com/complex_maths/status/2126864616538165581-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>账号风控与模型使用边界问题，提醒依赖云服务的团队评估合规风险。（社区 · Hacker News · 原题 Google account banned due to Gemini usage?）</description>
+  </item>
+  <item>
+    <title>obra/superpowers：可落地的 agentic 技能框架与开发方法论</title>
+    <link>https://github.com/obra/superpowers</link>
+    <guid isPermaLink="false">github.com/obra/superpowers-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>提供可复用的 agent 工程范式，比零散 prompt 更接近生产实践。（开源 · GitHub · 原题 obra/superpowers）</description>
+  </item>
+  <item>
+    <title>Anthropic 在理论密码分析上取得重大突破</title>
+    <link>https://twitter.com/AndrewCurran_/status/2127127873802911864</link>
+    <guid isPermaLink="false">twitter.com/AndrewCurran_/status/2127127873802911864-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>若属实将影响密码学与安全假设，值得关注后续论文与验证。（社区 · Hacker News · 原题 Anthropic has made a major breakthrough in theoretical cryptanalysis）</description>
   </item>
   <item>
     <title>代码驱动的 AI 插图比专用图像模型更实用</title>
     <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Nov/28/code-driven-ai-illustrations-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>Simon Willison 论证代码生成图表在精确性上碾压图像模型，选型参考。（博客 · Simon Willison · 原题 Code-driven AI illustrations are more useful than images from dedicated image models）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Nov/28/code-driven-ai-illustrations-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>给出可复现、可编辑的配图工作流，内容与工程团队可直接采用。（博客 · Simon Willison · 原题 Code-driven AI illustrations are more useful than images from dedicated image models）</description>
   </item>
   <item>
-    <title>App Store 与 Google Play 过审避坑手册开源</title>
+    <title>app-store-compliance：规避 App Store 与 Google Play 拒审的开源手册</title>
     <link>https://github.com/mjmirza/app-store-compliance</link>
-    <guid isPermaLink="false">github.com/mjmirza/app-store-compliance-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>汇总 128 个真实拒审案例与预检清单，上架前必读的合规速查。（开源 · GitHub · 原题 mjmirza/app-store-compliance）</description>
+    <guid isPermaLink="false">github.com/mjmirza/app-store-compliance-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>汇总 128 条拒审案例与预检清单，移动端上架前可直接对照排查。（开源 · GitHub · 原题 mjmirza/app-store-compliance）</description>
   </item>
   <item>
-    <title>superpowers：可落地的 Agent 技能框架与开发方法论</title>
-    <link>https://github.com/obra/superpowers</link>
-    <guid isPermaLink="false">github.com/obra/superpowers-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>提供成体系的 Agent 技能组织方式，比零散 prompt 更易工程化复用。（开源 · GitHub · 原题 obra/superpowers）</description>
+    <title>MIT 密码学研讨会设专场解读 Anthropic 成果</title>
+    <link>https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3</link>
+    <guid isPermaLink="false">github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>学术界的公开讨论是判断该突破真实分量的关键信号。（社区 · Hacker News · 原题 MIT cryptography workshop had a panel on &quot;Understanding the Anthropic results&quot;）</description>
   </item>
   <item>
-    <title>Trainium3 实测：用 LTX-2.5 生成视频</title>
-    <link>https://huggingface.co/blog/video-trainium3</link>
-    <guid isPermaLink="false">huggingface.co/blog/video-trainium3-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>AWS 自研芯片跑视频生成的首手数据，评估替代 GPU 成本的关键参考。（博客 · Hugging Face · 原题 Taking Trainium3 to the Track: Generating Videos with LTX-2.5）</description>
+    <title>LongWM-Bench：评测长程交互中的持久可导航世界</title>
+    <link>https://huggingface.co/papers/2611.36088</link>
+    <guid isPermaLink="false">huggingface.co/papers/2611.36088-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>为世界模型与长时交互提供统一评测，研究者可据此对比方案。（论文 · HF Papers · 原题 LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction）</description>
   </item>
   <item>
-    <title>Fleetlayer：跨机器调度大量 AI Agent 的框架</title>
-    <link>https://fleetlayer.ai/</link>
-    <guid isPermaLink="false">fleetlayer.ai-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>解决多机多 Agent 编排的工程痛点，适合搭建规模化 Agent 集群。（社区 · Hacker News · 原题 Show HN: Fleetlayer – Framework for running many AI agents on multiple machines）</description>
+    <title>Maco-RL：用混合任务强化学习扩展 agent 能力</title>
+    <link>https://huggingface.co/papers/2611.34703</link>
+    <guid isPermaLink="false">huggingface.co/papers/2611.34703-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>混合任务训练思路对提升 agent 泛化有直接参考价值。（论文 · HF Papers · 原题 Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning）</description>
   </item>
   <item>
-    <title>DeepMind 已让 AI Agent 接管部分 Gemini 实验算力</title>
-    <link>https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/</link>
-    <guid isPermaLink="false">the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>AI 自主调度算力做研究，是自动化科研闭环的真实信号。（社区 · Hacker News · 原题 AI agents now control part of DeepMind's compute for Gemini experiments）</description>
-  </item>
-  <item>
-    <title>主流编程语言为何需要形式化可验证能力</title>
-    <link>https://blainehansen.me/post/mainstream-verifiable-language/</link>
-    <guid isPermaLink="false">blainehansen.me/post/mainstream-verifiable-language-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>厘清形式化验证落地主流语言的障碍，关乎 AI 生成代码的可信度。（社区 · Lobste.rs · 原题 The need for a formally verifiable mainstream programming language）</description>
-  </item>
-  <item>
-    <title>llama.cpp 推出 AMD Ryzen 与 Radeon 基准面板</title>
-    <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-    <guid isPermaLink="false">huggingface.co/blog/ggml-org/llamacpp-amd-bench-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>AMD 平台推理性能有了统一对照数据，本地部署选型不再靠猜。（博客 · Hugging Face · 原题 Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon）</description>
-  </item>
-  <item>
-    <title>基于 Nemotron 3.5 Parse 的开放数据与推理加速实践</title>
-    <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-    <guid isPermaLink="false">huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 04:21:15 GMT</pubDate>
-    <description>给出微调加推理优化的完整路径，可直接复用到文档解析场景。（博客 · Hugging Face · 原题 Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference）</description>
+    <title>Agent 从单次反馈的部署经验中学习</title>
+    <link>https://huggingface.co/papers/2611.35765</link>
+    <guid isPermaLink="false">huggingface.co/papers/2611.35765-2026-11-30</guid>
+    <pubDate>Mon, 30 Nov 2026 04:53:23 GMT</pubDate>
+    <description>聚焦低反馈成本下的在线学习，贴近真实部署的工程约束。（论文 · HF Papers · 原题 Agent Learning from Single-Feedback Deployment Experience）</description>
   </item>
 </channel>
 </rss>
