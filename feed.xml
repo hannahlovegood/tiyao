@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 01 Dec 2026 12:46:00 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 18:55:45 GMT</lastBuildDate>
   <item>
-    <title>Claude-BugHunter：85 项技能的红队漏洞猎手工具包</title>
+    <title>Claude-BugHunter：85 项技能的漏洞猎手工具包</title>
     <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>开源 Claude Code 技能包，可直接用于漏洞挖掘与外部红队实战。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
+    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>开源红队技能包，可直接接入 Claude Code 做外网渗透测试。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
   </item>
   <item>
-    <title>对 Anthropic 格密码研究发现的初步评估</title>
-    <link>https://cirg.org/statements/1/</link>
-    <guid isPermaLink="false">cirg.org/statements/1-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>格密码是后量子迁移核心，该评估关乎安全选型与风险判断。（社区 · Hacker News · 原题 Initial Assessment of Anthropic's Findings on Lattice Cryptography）</description>
+    <title>MolmoWeb 2：用强化学习推进开放视觉网页智能体</title>
+    <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+    <guid isPermaLink="false">huggingface.co/blog/allenai/molmoweb2-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>开放视觉网页 Agent 新进展，强化学习路线值得跟踪。（博客 · Hugging Face · 原题 Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning）</description>
   </item>
   <item>
-    <title>概率编程入门（2021）</title>
-    <link>https://arxiv.org/abs/1809.10756</link>
-    <guid isPermaLink="false">arxiv.org/abs/1809.10756-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>概率建模仍是 Agent 与不确定性推理的基础，值得补课。（社区 · Lobste.rs · 原题 An Introduction to Probabilistic Programming (2021)）</description>
+    <title>OpenAI 将 dots 功能推向更多 ChatGPT 用户</title>
+    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+    <guid isPermaLink="false">openai.com/index/bringing-dots-to-more-people-in-chatgpt-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>dots 扩量意味着 ChatGPT 交互形态与使用场景再变化。（官方 · OpenAI · 原题 Bringing dots to more people in ChatGPT）</description>
   </item>
   <item>
-    <title>Agent 正在如何重塑软件工程</title>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>Google 官方视角，看清 Agent 对研发流程与分工的实际改动。（官方 · Google AI · 原题 How agents are reshaping software engineering）</description>
+    <title>EVA-Bench 多语言版：英文分数掩盖了什么</title>
+    <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
+    <guid isPermaLink="false">huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>揭示评测跨语言失真，做多语种 Agent 评估必读。（博客 · Hugging Face · 原题 EVA-Bench Goes Multilingual: What English Scores Don't Tell You）</description>
   </item>
   <item>
-    <title>Google 为搜索服务历史推出新模型训练控制</title>
-    <link>https://blog.google/products-and-platforms/products/search/search-services-history-controls/</link>
-    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/search-services-history-controls-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>训练数据授权趋严，直接影响数据合规与模型训练边界。（官方 · Google AI · 原题 We're rolling out a new model training control for Search Services History.）</description>
+    <title>OpenAI 与 AWS 在 re:Invent 扩大合作</title>
+    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+    <guid isPermaLink="false">openai.com/index/openai-aws-reinvent-2026-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>模型厂商与云绑定加深，影响企业采购与部署选型。（官方 · OpenAI · 原题 OpenAI and AWS expand partnership at re:Invent）</description>
   </item>
   <item>
-    <title>Netomi 为企业打开 Agentic Web 入口</title>
-    <link>https://openai.com/business/customer-stories/netomi-2026</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/netomi-2026-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>企业级 Agent 落地案例，可参考其集成与商业化路径。（官方 · OpenAI · 原题 Netomi unlocks the agentic web for the enterprise）</description>
+    <title>CellGemma：预测细胞反应加速癌症研究</title>
+    <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
+    <guid isPermaLink="false">deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>细胞反应预测模型，为 AI 制药与肿瘤研究提供新工具。（官方 · DeepMind · 原题 CellGemma: Predicting cell responses to help accelerate cancer research）</description>
   </item>
   <item>
-    <title>Hugging Face 开源现状：2026 年秋季</title>
-    <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
-    <guid isPermaLink="false">huggingface.co/blog/huggingface/state-of-os-hf-fall-2026-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>一份开源模型生态的量化快照，判断趋势与选型必读。（博客 · Hugging Face · 原题 State of Open Source on Hugging Face: Fall 2026）</description>
+    <title>用 Google Antigravity 做科学数据整理与引用核验</title>
+    <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
+    <guid isPermaLink="false">deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>科学数据与引用自动化，直接关系研究可信度与效率。（官方 · DeepMind · 原题 Accurate scientific data curation and citation verification with Google Antigravity）</description>
   </item>
   <item>
-    <title>Olmicro 发布：开放构建的小型高效混合模型</title>
-    <link>https://huggingface.co/blog/allenai/olmicro</link>
-    <guid isPermaLink="false">huggingface.co/blog/allenai/olmicro-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>小模型混合架构开源，适合低成本部署与本地化场景。（博客 · Hugging Face · 原题 Introducing Olmicro: Small, efficient hybrid models built in the open）</description>
+    <title>GoModel：开源 AI 网关，LiteLLM 的替代方案</title>
+    <link>https://gomodel.enterpilot.io/</link>
+    <guid isPermaLink="false">gomodel.enterpilot.io-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>多模型网关多一个开源选项，降低接入与切换成本。（社区 · Hacker News · 原题 Show HN: GoModel – an open-source AI gateway – LiteLLM alternative）</description>
   </item>
   <item>
-    <title>人们必须继续掌控未来</title>
-    <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-    <guid isPermaLink="false">openai.com/index/people-must-remain-in-control-of-the-future-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>OpenAI 的治理立场表态，关乎监管走向与行业红线。（官方 · OpenAI · 原题 People must remain in control of the future）</description>
+    <title>从配置做 Harness 工程：VAKRA 给 CUGA 的启示</title>
+    <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
+    <guid isPermaLink="false">huggingface.co/blog/ibm-research/cuga-lessons-from-vakra-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>Agent 评测脚手架配置化思路，可复用到自身评测体系。（博客 · Hugging Face · 原题 Harness Engineering Through Configuration: What VAKRA Taught CUGA）</description>
   </item>
   <item>
-    <title>Smart Biz iT 用 dots 为小企业打造网络安全教练</title>
-    <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/smart-biz-it-dots-2026-12-01</guid>
-    <pubDate>Tue, 01 Dec 2026 12:46:00 GMT</pubDate>
-    <description>垂直场景 Agent 案例，展示小企业安全服务的可复制模式。（官方 · OpenAI · 原题 Smart Biz iT builds a cyber coach for small businesses with dots）</description>
+    <title>Gemini 封禁范围或不止于 Gemini 本身</title>
+    <link>https://flaviocopes.com/google-ai-account-bans/</link>
+    <guid isPermaLink="false">flaviocopes.com/google-ai-account-bans-2026-12-03</guid>
+    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
+    <description>账号封禁外溢风险，提醒团队评估多模型依赖的合规边界。（社区 · Hacker News · 原题 It seems a Gemini ban might not be limited to just Gemini）</description>
   </item>
 </channel>
 </rss>
