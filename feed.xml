@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 02 Dec 2026 18:55:45 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 22:38:03 GMT</lastBuildDate>
   <item>
-    <title>Claude-BugHunter：85 项技能的漏洞猎手工具包</title>
+    <title>Claude-BugHunter：85项技能的开源红队工具包</title>
     <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>开源红队技能包，可直接接入 Claude Code 做外网渗透测试。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
+    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>一套可直接装载的Claude Code漏洞挖掘技能集，红队与安全研究可复用。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
   </item>
   <item>
-    <title>MolmoWeb 2：用强化学习推进开放视觉网页智能体</title>
-    <link>https://huggingface.co/blog/allenai/molmoweb2</link>
-    <guid isPermaLink="false">huggingface.co/blog/allenai/molmoweb2-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>开放视觉网页 Agent 新进展，强化学习路线值得跟踪。（博客 · Hugging Face · 原题 Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning）</description>
+    <title>雷德蒙德警方被曝秘密部署AI大规模监控</title>
+    <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
+    <guid isPermaLink="false">eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>AI监控落地公共治理的现实样本，隐私与合规风险值得警惕。（社区 · Hacker News · 原题 Redmond WA Police secretly implemented AI mass surveillance）</description>
   </item>
   <item>
-    <title>OpenAI 将 dots 功能推向更多 ChatGPT 用户</title>
-    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-    <guid isPermaLink="false">openai.com/index/bringing-dots-to-more-people-in-chatgpt-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>dots 扩量意味着 ChatGPT 交互形态与使用场景再变化。（官方 · OpenAI · 原题 Bringing dots to more people in ChatGPT）</description>
+    <title>Intuit与OpenAI合作打造NightFalcon保障复杂工作流</title>
+    <link>https://openai.com/business/customer-stories/intuit</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/intuit-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>企业级Agent安全编排的落地案例，可参考其工作流防护思路。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
   </item>
   <item>
-    <title>EVA-Bench 多语言版：英文分数掩盖了什么</title>
-    <link>https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual</link>
-    <guid isPermaLink="false">huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>揭示评测跨语言失真，做多语种 Agent 评估必读。（博客 · Hugging Face · 原题 EVA-Bench Goes Multilingual: What English Scores Don't Tell You）</description>
+    <title>Gemini API 支持对话中途插入指令</title>
+    <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>多轮对话可控性提升，开发者可动态调整模型行为而无需重开会话。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
   </item>
   <item>
-    <title>OpenAI 与 AWS 在 re:Invent 扩大合作</title>
-    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-    <guid isPermaLink="false">openai.com/index/openai-aws-reinvent-2026-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>模型厂商与云绑定加深，影响企业采购与部署选型。（官方 · OpenAI · 原题 OpenAI and AWS expand partnership at re:Invent）</description>
+    <title>OpenAI 详解其对齐度量方法</title>
+    <link>https://openai.com/index/how-we-measure-alignment</link>
+    <guid isPermaLink="false">openai.com/index/how-we-measure-alignment-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>了解对齐评估的具体指标，有助于判断模型安全声明的可信度。（官方 · OpenAI · 原题 How we measure alignment）</description>
   </item>
   <item>
-    <title>CellGemma：预测细胞反应加速癌症研究</title>
-    <link>https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/</link>
-    <guid isPermaLink="false">deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>细胞反应预测模型，为 AI 制药与肿瘤研究提供新工具。（官方 · DeepMind · 原题 CellGemma: Predicting cell responses to help accelerate cancer research）</description>
+    <title>Google 11月AI进展汇总</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>一页速览Google当月模型与产品更新，快速补齐信息差。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
   </item>
   <item>
-    <title>用 Google Antigravity 做科学数据整理与引用核验</title>
-    <link>https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/</link>
-    <guid isPermaLink="false">deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>科学数据与引用自动化，直接关系研究可信度与效率。（官方 · DeepMind · 原题 Accurate scientific data curation and citation verification with Google Antigravity）</description>
+    <title>Gemini 三大节日趋势与实用提示词</title>
+    <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>可直接复用的消费场景prompt范例，适合产品与运营参考。（官方 · Google AI · 原题 3 Gemini holiday trends — and prompts to try）</description>
   </item>
   <item>
-    <title>GoModel：开源 AI 网关，LiteLLM 的替代方案</title>
-    <link>https://gomodel.enterpilot.io/</link>
-    <guid isPermaLink="false">gomodel.enterpilot.io-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>多模型网关多一个开源选项，降低接入与切换成本。（社区 · Hacker News · 原题 Show HN: GoModel – an open-source AI gateway – LiteLLM alternative）</description>
+    <title>Pillsbury 用AI重构其集体法律知识获取</title>
+    <link>https://openai.com/business/customer-stories/pillsbury</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/pillsbury-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>法律知识库+AI的行业落地样本，专业服务领域可借鉴。（官方 · OpenAI · 原题 Pillsbury is rethinking access to its collective legal knowledge）</description>
   </item>
   <item>
-    <title>从配置做 Harness 工程：VAKRA 给 CUGA 的启示</title>
-    <link>https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra</link>
-    <guid isPermaLink="false">huggingface.co/blog/ibm-research/cuga-lessons-from-vakra-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>Agent 评测脚手架配置化思路，可复用到自身评测体系。（博客 · Hugging Face · 原题 Harness Engineering Through Configuration: What VAKRA Taught CUGA）</description>
+    <title>Molmo 3：为开源视觉语言模型引入3D理解与定位</title>
+    <link>https://huggingface.co/blog/allenai/molmo3</link>
+    <guid isPermaLink="false">huggingface.co/blog/allenai/molmo3-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>开源VLM补齐3D空间能力，机器人及具身智能方向值得关注。（博客 · Hugging Face · 原题 Molmo 3: Bringing 3D understanding and grounding to an open vision-language model）</description>
   </item>
   <item>
-    <title>Gemini 封禁范围或不止于 Gemini 本身</title>
-    <link>https://flaviocopes.com/google-ai-account-bans/</link>
-    <guid isPermaLink="false">flaviocopes.com/google-ai-account-bans-2026-12-03</guid>
-    <pubDate>Wed, 02 Dec 2026 18:55:45 GMT</pubDate>
-    <description>账号封禁外溢风险，提醒团队评估多模型依赖的合规边界。（社区 · Hacker News · 原题 It seems a Gemini ban might not be limited to just Gemini）</description>
+    <title>VisionPsy2：把端侧VLM推进到1B参数以下</title>
+    <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
+    <guid isPermaLink="false">huggingface.co/blog/qvac/visionpsy2-blog-2026-12-04</guid>
+    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
+    <description>亚十亿参数端侧视觉模型，为离线低功耗部署提供新选项。（博客 · Hugging Face · 原题 VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs）</description>
   </item>
 </channel>
 </rss>
