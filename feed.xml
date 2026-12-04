@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 03 Dec 2026 22:38:03 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:54:02 GMT</lastBuildDate>
   <item>
-    <title>Claude-BugHunter：85项技能的开源红队工具包</title>
-    <link>https://github.com/elementalsouls/Claude-BugHunter</link>
-    <guid isPermaLink="false">github.com/elementalsouls/Claude-BugHunter-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>一套可直接装载的Claude Code漏洞挖掘技能集，红队与安全研究可复用。（开源 · GitHub · 原题 elementalsouls/Claude-BugHunter）</description>
+    <title>TradingAgents：迈向智能体金融研究</title>
+    <link>https://github.com/TauricResearch/TradingAgents</link>
+    <guid isPermaLink="false">github.com/TauricResearch/TradingAgents-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>开源多智能体金融研究框架，量化与投研从业者可参考其架构设计。（开源 · GitHub · 原题 TauricResearch/TradingAgents）</description>
   </item>
   <item>
-    <title>雷德蒙德警方被曝秘密部署AI大规模监控</title>
-    <link>https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</link>
-    <guid isPermaLink="false">eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>AI监控落地公共治理的现实样本，隐私与合规风险值得警惕。（社区 · Hacker News · 原题 Redmond WA Police secretly implemented AI mass surveillance）</description>
+    <title>我离开大厂，用 AI 从零构建产品</title>
+    <link>https://drawsolve.com/blog/building-with-ai</link>
+    <guid isPermaLink="false">drawsolve.com/blog/building-with-ai-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>一线开发者转型实录，揭示 AI 创业的真实成本与取舍。（社区 · Hacker News · 原题 I quit big tech to build with AI）</description>
   </item>
   <item>
-    <title>Intuit与OpenAI合作打造NightFalcon保障复杂工作流</title>
+    <title>Intuit 与 OpenAI 打造 NightFalcon 守护复杂工作流</title>
     <link>https://openai.com/business/customer-stories/intuit</link>
     <guid isPermaLink="false">openai.com/business/customer-stories/intuit-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>企业级Agent安全编排的落地案例，可参考其工作流防护思路。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>企业级安全编排案例，关乎 AI 工作流落地的合规边界。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
   </item>
   <item>
-    <title>Gemini API 支持对话中途插入指令</title>
+    <title>Gemini API 支持对话中途指令</title>
     <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
     <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>多轮对话可控性提升，开发者可动态调整模型行为而无需重开会话。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>多轮对话可控性提升，直接影响 Agent 与客服类应用开发。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
   </item>
   <item>
-    <title>OpenAI 详解其对齐度量方法</title>
+    <title>OpenAI 如何度量对齐</title>
     <link>https://openai.com/index/how-we-measure-alignment</link>
     <guid isPermaLink="false">openai.com/index/how-we-measure-alignment-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>了解对齐评估的具体指标，有助于判断模型安全声明的可信度。（官方 · OpenAI · 原题 How we measure alignment）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>对齐评估方法论公开，为安全研究与模型选型提供参照。（官方 · OpenAI · 原题 How we measure alignment）</description>
   </item>
   <item>
-    <title>Google 11月AI进展汇总</title>
+    <title>Google 十一月 AI 发布汇总</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
     <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>一页速览Google当月模型与产品更新，快速补齐信息差。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>一页速览 Google 当月动作，快速补齐信息差。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
   </item>
   <item>
-    <title>Gemini 三大节日趋势与实用提示词</title>
+    <title>Qwen 4 登场：端侧也能跑的前沿智能</title>
+    <link>https://huggingface.co/blog/qwen4</link>
+    <guid isPermaLink="false">huggingface.co/blog/qwen4-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>端侧能力再上台阶，影响本地部署与隐私敏感场景选型。（博客 · Hugging Face · 原题 Welcome Qwen 4: Cutting-edge intelligence on-device）</description>
+  </item>
+  <item>
+    <title>Gemini 三大假日趋势与可试提示词</title>
     <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
     <guid isPermaLink="false">blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>可直接复用的消费场景prompt范例，适合产品与运营参考。（官方 · Google AI · 原题 3 Gemini holiday trends — and prompts to try）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>消费场景提示词范例，可直接复用到营销与内容生产。（官方 · Google AI · 原题 3 Gemini holiday trends — and prompts to try）</description>
   </item>
   <item>
-    <title>Pillsbury 用AI重构其集体法律知识获取</title>
+    <title>Pillsbury 重塑集体法律知识获取方式</title>
     <link>https://openai.com/business/customer-stories/pillsbury</link>
     <guid isPermaLink="false">openai.com/business/customer-stories/pillsbury-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>法律知识库+AI的行业落地样本，专业服务领域可借鉴。（官方 · OpenAI · 原题 Pillsbury is rethinking access to its collective legal knowledge）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>律所知识管理案例，展示专业服务业的 AI 改造路径。（官方 · OpenAI · 原题 Pillsbury is rethinking access to its collective legal knowledge）</description>
   </item>
   <item>
-    <title>Molmo 3：为开源视觉语言模型引入3D理解与定位</title>
+    <title>Molmo 3：为开源视觉语言模型带来 3D 理解与定位</title>
     <link>https://huggingface.co/blog/allenai/molmo3</link>
     <guid isPermaLink="false">huggingface.co/blog/allenai/molmo3-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>开源VLM补齐3D空间能力，机器人及具身智能方向值得关注。（博客 · Hugging Face · 原题 Molmo 3: Bringing 3D understanding and grounding to an open vision-language model）</description>
-  </item>
-  <item>
-    <title>VisionPsy2：把端侧VLM推进到1B参数以下</title>
-    <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
-    <guid isPermaLink="false">huggingface.co/blog/qvac/visionpsy2-blog-2026-12-04</guid>
-    <pubDate>Thu, 03 Dec 2026 22:38:03 GMT</pubDate>
-    <description>亚十亿参数端侧视觉模型，为离线低功耗部署提供新选项。（博客 · Hugging Face · 原题 VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs）</description>
+    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
+    <description>开源 VLM 补齐空间理解，机器人、具身智能可直接受益。（博客 · Hugging Face · 原题 Molmo 3: Bringing 3D understanding and grounding to an open vision-language model）</description>
   </item>
 </channel>
 </rss>
