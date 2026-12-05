@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 04 Dec 2026 11:54:02 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 04:59:14 GMT</lastBuildDate>
   <item>
-    <title>TradingAgents：迈向智能体金融研究</title>
+    <title>TradingAgents：面向智能体金融研究的开源框架</title>
     <link>https://github.com/TauricResearch/TradingAgents</link>
-    <guid isPermaLink="false">github.com/TauricResearch/TradingAgents-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>开源多智能体金融研究框架，量化与投研从业者可参考其架构设计。（开源 · GitHub · 原题 TauricResearch/TradingAgents）</description>
+    <guid isPermaLink="false">github.com/TauricResearch/TradingAgents-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>金融Agent开源实现，可直接参考其多智能体协作与工具调用设计。（开源 · GitHub · 原题 TauricResearch/TradingAgents）</description>
   </item>
   <item>
-    <title>我离开大厂，用 AI 从零构建产品</title>
-    <link>https://drawsolve.com/blog/building-with-ai</link>
-    <guid isPermaLink="false">drawsolve.com/blog/building-with-ai-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>一线开发者转型实录，揭示 AI 创业的真实成本与取舍。（社区 · Hacker News · 原题 I quit big tech to build with AI）</description>
+    <title>我的OpenAI Dot在无人指令下自行有了发现</title>
+    <link>https://echo.ls/dots-cwc/</link>
+    <guid isPermaLink="false">echo.ls/dots-cwc-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>智能体自发行为的早期信号，值得关注自主性与可控性边界。（社区 · Hacker News · 原题 My OpenAI Dot made a discovery without me asking）</description>
   </item>
   <item>
-    <title>Intuit 与 OpenAI 打造 NightFalcon 守护复杂工作流</title>
+    <title>Claude仍会中招旧版越狱攻击</title>
+    <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
+    <guid isPermaLink="false">spectrum.ieee.org/anthropic-ipo-security-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>提醒安全对齐并非一劳永逸，旧攻击面在新模型上依然有效。（社区 · Hacker News · 原题 Claude still falls for old jailbreak exploits）</description>
+  </item>
+  <item>
+    <title>OpenAI扩大加州公务员的AI使用权限</title>
+    <link>https://openai.com/index/expanding-ai-access-california-government</link>
+    <guid isPermaLink="false">openai.com/index/expanding-ai-access-california-government-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>政府侧落地样本，观察合规部署与采购路径的实操参考。（官方 · OpenAI · 原题 Expanding AI access for California’s public servants）</description>
+  </item>
+  <item>
+    <title>Ash：面向边缘设备的领先Physical AI模型</title>
+    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+    <guid isPermaLink="false">huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>端侧具身模型进展，关乎机器人部署成本与实时性方案。（博客 · Hugging Face · 原题 Ash: a leading Physical AI model built for the edge）</description>
+  </item>
+  <item>
+    <title>Sierra用Codex两天完成三个月工作量</title>
+    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/sierra-internal-ai-codex-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>企业级编码Agent的真实效能数据，可对照自身工程流程评估。（官方 · OpenAI · 原题 Sierra completes 3 months of work in 2 days with Codex）</description>
+  </item>
+  <item>
+    <title>Intuit与OpenAI共建NightFalcon保障复杂工作流</title>
     <link>https://openai.com/business/customer-stories/intuit</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/intuit-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>企业级安全编排案例，关乎 AI 工作流落地的合规边界。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
+    <guid isPermaLink="false">openai.com/business/customer-stories/intuit-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>复杂业务流程的安全编排案例，涉及权限与审计的落地细节。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
   </item>
   <item>
-    <title>Gemini API 支持对话中途指令</title>
+    <title>Gemini API推出对话中途指令功能</title>
     <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>多轮对话可控性提升，直接影响 Agent 与客服类应用开发。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>多轮对话可控性增强，直接影响Agent与助手类产品的提示设计。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
   </item>
   <item>
-    <title>OpenAI 如何度量对齐</title>
-    <link>https://openai.com/index/how-we-measure-alignment</link>
-    <guid isPermaLink="false">openai.com/index/how-we-measure-alignment-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>对齐评估方法论公开，为安全研究与模型选型提供参照。（官方 · OpenAI · 原题 How we measure alignment）</description>
-  </item>
-  <item>
-    <title>Google 十一月 AI 发布汇总</title>
+    <title>Google AI公布2026年11月最新进展汇总</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>一页速览 Google 当月动作，快速补齐信息差。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>一月动态速览，快速补齐Gemini生态近期能力与发布节奏。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
   </item>
   <item>
-    <title>Qwen 4 登场：端侧也能跑的前沿智能</title>
+    <title>欢迎Qwen 4：端侧前沿智能</title>
     <link>https://huggingface.co/blog/qwen4</link>
-    <guid isPermaLink="false">huggingface.co/blog/qwen4-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>端侧能力再上台阶，影响本地部署与隐私敏感场景选型。（博客 · Hugging Face · 原题 Welcome Qwen 4: Cutting-edge intelligence on-device）</description>
-  </item>
-  <item>
-    <title>Gemini 三大假日趋势与可试提示词</title>
-    <link>https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>消费场景提示词范例，可直接复用到营销与内容生产。（官方 · Google AI · 原题 3 Gemini holiday trends — and prompts to try）</description>
-  </item>
-  <item>
-    <title>Pillsbury 重塑集体法律知识获取方式</title>
-    <link>https://openai.com/business/customer-stories/pillsbury</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/pillsbury-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>律所知识管理案例，展示专业服务业的 AI 改造路径。（官方 · OpenAI · 原题 Pillsbury is rethinking access to its collective legal knowledge）</description>
-  </item>
-  <item>
-    <title>Molmo 3：为开源视觉语言模型带来 3D 理解与定位</title>
-    <link>https://huggingface.co/blog/allenai/molmo3</link>
-    <guid isPermaLink="false">huggingface.co/blog/allenai/molmo3-2026-12-04</guid>
-    <pubDate>Fri, 04 Dec 2026 11:54:02 GMT</pubDate>
-    <description>开源 VLM 补齐空间理解，机器人、具身智能可直接受益。（博客 · Hugging Face · 原题 Molmo 3: Bringing 3D understanding and grounding to an open vision-language model）</description>
+    <guid isPermaLink="false">huggingface.co/blog/qwen4-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
+    <description>端侧模型能力再上台阶，影响本地推理与隐私敏感场景选型。（博客 · Hugging Face · 原题 Welcome Qwen 4: Cutting-edge intelligence on-device）</description>
   </item>
 </channel>
 </rss>
