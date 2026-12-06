@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sat, 05 Dec 2026 04:59:14 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 04:39:44 GMT</lastBuildDate>
   <item>
-    <title>TradingAgents：面向智能体金融研究的开源框架</title>
-    <link>https://github.com/TauricResearch/TradingAgents</link>
-    <guid isPermaLink="false">github.com/TauricResearch/TradingAgents-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>金融Agent开源实现，可直接参考其多智能体协作与工具调用设计。（开源 · GitHub · 原题 TauricResearch/TradingAgents）</description>
+    <title>Strata：消费级硬件一键跑大模型的开源推理引擎</title>
+    <link>https://github.com/Niko1221/Strata</link>
+    <guid isPermaLink="false">github.com/Niko1221/Strata-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>降低本地部署门槛，关注端侧推理的开发者可直接试用。（开源 · GitHub · 原题 Niko1221/Strata）</description>
   </item>
   <item>
-    <title>我的OpenAI Dot在无人指令下自行有了发现</title>
-    <link>https://echo.ls/dots-cwc/</link>
-    <guid isPermaLink="false">echo.ls/dots-cwc-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>智能体自发行为的早期信号，值得关注自主性与可控性边界。（社区 · Hacker News · 原题 My OpenAI Dot made a discovery without me asking）</description>
+    <title>Anthropic 未兑现其理想承诺</title>
+    <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
+    <guid isPermaLink="false">lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>社区质疑头部实验室言行不一，关乎信任与治理讨论。（社区 · Hacker News · 原题 Anthropic is not living up to its ideals）</description>
   </item>
   <item>
-    <title>Claude仍会中招旧版越狱攻击</title>
-    <link>https://spectrum.ieee.org/anthropic-ipo-security</link>
-    <guid isPermaLink="false">spectrum.ieee.org/anthropic-ipo-security-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>提醒安全对齐并非一劳永逸，旧攻击面在新模型上依然有效。（社区 · Hacker News · 原题 Claude still falls for old jailbreak exploits）</description>
+    <title>OpenAI 与 Anthropic 就密码学进展发表联合声明</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+    <guid isPermaLink="false">openai.com/index/joint-statement-recent-advances-cryptography-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>两大对手罕见联手，暗示安全与加密议题的新动向。（官方 · OpenAI + Hacker News · 原题 Joint statement from OpenAI and Anthropic on recent advances in cryptography）</description>
   </item>
   <item>
-    <title>OpenAI扩大加州公务员的AI使用权限</title>
+    <title>Datasette Agent：用 AI 分析 SQLite 数据的助手</title>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-agent-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>数据工具接入 LLM 的实操范例，可借鉴其设计思路。（博客 · Simon Willison · 原题 Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)）</description>
+  </item>
+  <item>
+    <title>datasette-llm 0.2a0 发布</title>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-llm-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>插件更新细节，Datasette 生态开发者值得跟进。（博客 · Simon Willison · 原题 datasette-llm 0.2a0）</description>
+  </item>
+  <item>
+    <title>Anthropic 与 OpenAI 就密码学进展发表联合声明</title>
+    <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+    <guid isPermaLink="false">anthropic.com/news/joint-statement-cryptography-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>同一声明的另一入口，确认双方合作信号。（官方 · Anthropic + Hacker News · 原题 Joint statement from Anthropic and OpenAI on recent advances in cryptography）</description>
+  </item>
+  <item>
+    <title>摘录：OpenAI 与 Anthropic 联合声明</title>
+    <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>Simon Willison 的摘录视角，快速把握声明要点。（博客 · Simon Willison · 原题 Quoting Joint statement from OpenAI and Anthropic）</description>
+  </item>
+  <item>
+    <title>OpenAI 扩大加州公务员的 AI 使用权限</title>
     <link>https://openai.com/index/expanding-ai-access-california-government</link>
-    <guid isPermaLink="false">openai.com/index/expanding-ai-access-california-government-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>政府侧落地样本，观察合规部署与采购路径的实操参考。（官方 · OpenAI · 原题 Expanding AI access for California’s public servants）</description>
+    <guid isPermaLink="false">openai.com/index/expanding-ai-access-california-government-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>政府侧落地案例，反映公共部门采购与合规趋势。（官方 · OpenAI · 原题 Expanding AI access for California’s public servants）</description>
   </item>
   <item>
-    <title>Ash：面向边缘设备的领先Physical AI模型</title>
+    <title>Infisical：开源密钥与 AI Agent 安全管理平台</title>
+    <link>https://github.com/Infisical/infisical</link>
+    <guid isPermaLink="false">github.com/Infisical/infisical-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>Agent 时代的凭证管理刚需，开源方案可直接评估。（开源 · GitHub · 原题 Infisical/infisical）</description>
+  </item>
+  <item>
+    <title>Ash：面向边缘设备的领先 Physical AI 模型</title>
     <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-    <guid isPermaLink="false">huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>端侧具身模型进展，关乎机器人部署成本与实时性方案。（博客 · Hugging Face · 原题 Ash: a leading Physical AI model built for the edge）</description>
-  </item>
-  <item>
-    <title>Sierra用Codex两天完成三个月工作量</title>
-    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/sierra-internal-ai-codex-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>企业级编码Agent的真实效能数据，可对照自身工程流程评估。（官方 · OpenAI · 原题 Sierra completes 3 months of work in 2 days with Codex）</description>
-  </item>
-  <item>
-    <title>Intuit与OpenAI共建NightFalcon保障复杂工作流</title>
-    <link>https://openai.com/business/customer-stories/intuit</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/intuit-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>复杂业务流程的安全编排案例，涉及权限与审计的落地细节。（官方 · OpenAI · 原题 Intuit and OpenAI build NightFalcon to secure complex workflows）</description>
-  </item>
-  <item>
-    <title>Gemini API推出对话中途指令功能</title>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>多轮对话可控性增强，直接影响Agent与助手类产品的提示设计。（官方 · Google AI · 原题 Introducing mid-conversation instructions in the Gemini API）</description>
-  </item>
-  <item>
-    <title>Google AI公布2026年11月最新进展汇总</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>一月动态速览，快速补齐Gemini生态近期能力与发布节奏。（官方 · Google AI · 原题 The latest AI news we announced in November 2026）</description>
-  </item>
-  <item>
-    <title>欢迎Qwen 4：端侧前沿智能</title>
-    <link>https://huggingface.co/blog/qwen4</link>
-    <guid isPermaLink="false">huggingface.co/blog/qwen4-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 04:59:14 GMT</pubDate>
-    <description>端侧模型能力再上台阶，影响本地推理与隐私敏感场景选型。（博客 · Hugging Face · 原题 Welcome Qwen 4: Cutting-edge intelligence on-device）</description>
+    <guid isPermaLink="false">huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
+    <description>端侧具身智能新模型，关注机器人落地的必读。（博客 · Hugging Face · 原题 Ash: a leading Physical AI model built for the edge）</description>
   </item>
 </channel>
 </rss>
