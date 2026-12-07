@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 06 Dec 2026 04:39:44 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 04:57:48 GMT</lastBuildDate>
   <item>
-    <title>Strata：消费级硬件一键跑大模型的开源推理引擎</title>
-    <link>https://github.com/Niko1221/Strata</link>
-    <guid isPermaLink="false">github.com/Niko1221/Strata-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>降低本地部署门槛，关注端侧推理的开发者可直接试用。（开源 · GitHub · 原题 Niko1221/Strata）</description>
+    <title>icm-architect：用文件夹结构设计Agent架构</title>
+    <link>https://github.com/RinDig/icm-architect</link>
+    <guid isPermaLink="false">github.com/RinDig/icm-architect-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>把流程和问题映射为ICM工作区，为Agent工程化提供可复用的结构范式。（开源 · GitHub · 原题 RinDig/icm-architect）</description>
   </item>
   <item>
-    <title>Anthropic 未兑现其理想承诺</title>
+    <title>Anthropic被指未践行自身理念</title>
     <link>https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals</link>
-    <guid isPermaLink="false">lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>社区质疑头部实验室言行不一，关乎信任与治理讨论。（社区 · Hacker News · 原题 Anthropic is not living up to its ideals）</description>
+    <guid isPermaLink="false">lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>头部安全派公司遭信任质疑，值得关注其治理与对外承诺的落差。（社区 · Hacker News · 原题 Anthropic is not living up to its ideals）</description>
   </item>
   <item>
-    <title>OpenAI 与 Anthropic 就密码学进展发表联合声明</title>
+    <title>OpenAI与Anthropic联合声明：密码学新进展</title>
     <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-    <guid isPermaLink="false">openai.com/index/joint-statement-recent-advances-cryptography-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>两大对手罕见联手，暗示安全与加密议题的新动向。（官方 · OpenAI + Hacker News · 原题 Joint statement from OpenAI and Anthropic on recent advances in cryptography）</description>
+    <guid isPermaLink="false">openai.com/index/joint-statement-recent-advances-cryptography-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>两家罕见联手发声，或预示AI攻防与安全基线将有实质变化。（官方 · OpenAI + Hacker News · 原题 Joint statement from OpenAI and Anthropic on recent advances in cryptography）</description>
   </item>
   <item>
-    <title>Datasette Agent：用 AI 分析 SQLite 数据的助手</title>
+    <title>OpenAI CFO承认30亿美元广告收入按单日年化</title>
+    <link>https://twitter.com/ns123abc/status/2128911006709457268</link>
+    <guid isPermaLink="false">twitter.com/ns123abc/status/2128911006709457268-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>数字口径被拆穿，提醒从业者审慎看待AI公司披露的增长指标。（社区 · Hacker News · 原题 OpenAI's CFO reveals &quot;$3B ad run rate&quot; was annualized off one day）</description>
+  </item>
+  <item>
+    <title>Datasette Agent：SQLite数据的AI分析助手</title>
     <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-agent-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>数据工具接入 LLM 的实操范例，可借鉴其设计思路。（博客 · Simon Willison · 原题 Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-agent-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>给数据工具加自然语言入口，是本地数据分析产品化的可抄作业。（博客 · Simon Willison · 原题 Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)）</description>
   </item>
   <item>
     <title>datasette-llm 0.2a0 发布</title>
     <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-llm-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>插件更新细节，Datasette 生态开发者值得跟进。（博客 · Simon Willison · 原题 datasette-llm 0.2a0）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/datasette-llm-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>插件层更新，直接影响Datasette生态中LLM集成的实现方式。（博客 · Simon Willison · 原题 datasette-llm 0.2a0）</description>
   </item>
   <item>
-    <title>Anthropic 与 OpenAI 就密码学进展发表联合声明</title>
+    <title>Anthropic与OpenAI联合声明：密码学新进展</title>
     <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
-    <guid isPermaLink="false">anthropic.com/news/joint-statement-cryptography-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>同一声明的另一入口，确认双方合作信号。（官方 · Anthropic + Hacker News · 原题 Joint statement from Anthropic and OpenAI on recent advances in cryptography）</description>
+    <guid isPermaLink="false">anthropic.com/news/joint-statement-cryptography-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>同一声明的另一视角，关注两家在安全议题上的协同信号。（官方 · Anthropic + Hacker News · 原题 Joint statement from Anthropic and OpenAI on recent advances in cryptography）</description>
   </item>
   <item>
-    <title>摘录：OpenAI 与 Anthropic 联合声明</title>
+    <title>引述：OpenAI与Anthropic联合声明</title>
     <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>Simon Willison 的摘录视角，快速把握声明要点。（博客 · Simon Willison · 原题 Quoting Joint statement from OpenAI and Anthropic）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>Simon Willison的摘录与点评，快速把握声明要点与业内解读。（博客 · Simon Willison · 原题 Quoting Joint statement from OpenAI and Anthropic）</description>
   </item>
   <item>
-    <title>OpenAI 扩大加州公务员的 AI 使用权限</title>
+    <title>OpenAI扩大加州公共服务AI接入</title>
     <link>https://openai.com/index/expanding-ai-access-california-government</link>
-    <guid isPermaLink="false">openai.com/index/expanding-ai-access-california-government-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>政府侧落地案例，反映公共部门采购与合规趋势。（官方 · OpenAI · 原题 Expanding AI access for California’s public servants）</description>
+    <guid isPermaLink="false">openai.com/index/expanding-ai-access-california-government-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>政府侧落地样本，观察AI采购与合规路径的实操参考。（官方 · OpenAI · 原题 Expanding AI access for California’s public servants）</description>
   </item>
   <item>
-    <title>Infisical：开源密钥与 AI Agent 安全管理平台</title>
-    <link>https://github.com/Infisical/infisical</link>
-    <guid isPermaLink="false">github.com/Infisical/infisical-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>Agent 时代的凭证管理刚需，开源方案可直接评估。（开源 · GitHub · 原题 Infisical/infisical）</description>
-  </item>
-  <item>
-    <title>Ash：面向边缘设备的领先 Physical AI 模型</title>
-    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-    <guid isPermaLink="false">huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 04:39:44 GMT</pubDate>
-    <description>端侧具身智能新模型，关注机器人落地的必读。（博客 · Hugging Face · 原题 Ash: a leading Physical AI model built for the edge）</description>
+    <title>Intel Xe3与Apple M2的bfloat16差距</title>
+    <link>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</link>
+    <guid isPermaLink="false">carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 04:57:48 GMT</pubDate>
+    <description>硬件算力对比关乎本地推理选型，影响成本与性能权衡。（社区 · Lobste.rs · 原题 Intel Xe3 vs Apple M2 bfloat16 gap）</description>
   </item>
 </channel>
 </rss>
