@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 08 Dec 2026 08:53:21 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:20:16 GMT</lastBuildDate>
   <item>
-    <title>Strata：消费级硬件一键跑大模型</title>
-    <link>https://github.com/Niko1221/Strata</link>
-    <guid isPermaLink="false">github.com/Niko1221/Strata-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>跨平台一键部署，降低本地推理门槛，值得实测。（开源 · GitHub · 原题 Niko1221/Strata）</description>
+    <title>icm-architect：用文件夹结构编排 Agent 架构</title>
+    <link>https://github.com/RinDig/icm-architect</link>
+    <guid isPermaLink="false">github.com/RinDig/icm-architect-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>把流程与问题拆成可复用 Agent 工作区，值得参考其组织范式。（开源 · GitHub · 原题 RinDig/icm-architect）</description>
   </item>
   <item>
-    <title>Google 与 Kaggle 推出 AI 评估强化课程</title>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>官方评估方法论，补上模型上线前最缺的一课。（官方 · Google AI · 原题 Join Google and Kaggle’s new AI Evaluation Intensive）</description>
+    <title>OpenAI 谈协同应对关键漏洞的规模化机制</title>
+    <link>https://openai.com/index/vulnerability-response-with-ai</link>
+    <guid isPermaLink="false">openai.com/index/vulnerability-response-with-ai-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>了解头部厂商漏洞响应流程，对安全与平台团队有直接借鉴。（官方 · OpenAI · 原题 Scaling a coordinated response to critical vulnerabilities）</description>
   </item>
   <item>
-    <title>Hugging Face Hub 启用后量子 SSH</title>
-    <link>https://huggingface.co/blog/ssh-post-quantum</link>
-    <guid isPermaLink="false">huggingface.co/blog/ssh-post-quantum-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>供应链安全先行，平台级迁移信号值得关注。（博客 · Hugging Face · 原题 Post-quantum SSH on the Hub）</description>
+    <title>黄仁勋听证会期间参议员收 120 万美元 Anthropic 相关捐款</title>
+    <link>https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380</link>
+    <guid isPermaLink="false">ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>AI 政治献金动向，预示监管博弈与政策风向的变量。（社区 · Hacker News · 原题 Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations）</description>
   </item>
   <item>
-    <title>LLM CLI 新增推理与 OpenAI 端点支持</title>
-    <link>https://simonwillison.net/2026/Dec/7/llm/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/7/llm-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>命令行接推理模型，Datasette 工作流更顺手。（博客 · Simon Willison · 原题 The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)）</description>
+    <title>magnitude：把模型分散到 GPU、内存与 SSD 的开源推理引擎</title>
+    <link>https://github.com/magnitudedev/magnitude</link>
+    <guid isPermaLink="false">github.com/magnitudedev/magnitude-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>让普通 Mac/PC 跑大模型，降低本地部署门槛，值得实测。（开源 · GitHub · 原题 magnitudedev/magnitude）</description>
   </item>
   <item>
-    <title>Claude 让用户自费 token 写 bug 报告</title>
-    <link>https://twitter.com/game00dev/status/2129709935953076495</link>
-    <guid isPermaLink="false">twitter.com/game00dev/status/2129709935953076495-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>成本转嫁争议，暴露 AI 产品反馈机制设计问题。（社区 · Hacker News · 原题 Claude now burns your own tokens preparing bug reports for Anthropic）</description>
+    <title>Google 搜索上线 Nano Banana 3 图像生成与编辑</title>
+    <link>https://blog.google/products-and-platforms/products/search/nano-banana-3-search/</link>
+    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/nano-banana-3-search-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>图像模型进入搜索入口，直接影响内容生产与流量分发。（官方 · Google AI · 原题 Create and edit images in Search with Nano Banana 3, our best image model yet.）</description>
   </item>
   <item>
-    <title>datasette-llm 0.3a0 发布</title>
-    <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/7/datasette-llm-2-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>数据工具接入 LLM 的早期版本，适合尝鲜者。（博客 · Simon Willison · 原题 datasette-llm 0.3a0）</description>
+    <title>Google Analytics 推出 Ask Advisor，先复盘 2026 再规划 2027</title>
+    <link>https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/</link>
+    <guid isPermaLink="false">blog.google/products/marketingplatform/analytics/end-of-year-analytics-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>分析工具自然语言化，营销与数据团队的工作流将改写。（官方 · Google AI · 原题 See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.）</description>
   </item>
   <item>
-    <title>LLM UI 的坏味道与规避之道</title>
-    <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/7/llm-ui-smells-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>交互反模式清单，做 AI 产品前先对照自查。（博客 · Simon Willison · 原题 LLM UI Smells &amp; How to Avoid Them）</description>
+    <title>DeepMind：Nano Banana 3 带来精准图像创作控制</title>
+    <link>https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/</link>
+    <guid isPermaLink="false">deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>看细节控制能力升级，判断生成图像在专业场景的可用性。（官方 · DeepMind · 原题 Nano Banana 3 brings precise creative control to your images）</description>
   </item>
   <item>
-    <title>Hugging Face 全面开放 Harness Adapters</title>
-    <link>https://huggingface.co/blog/harness-adapters-for-all</link>
-    <guid isPermaLink="false">huggingface.co/blog/harness-adapters-for-all-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>评测适配器通用化，模型对比结果更可信。（博客 · Hugging Face · 原题 Harness Adapters for All, Now!）</description>
+    <title>Perplexity 用 Codex 与 Daybreak 构建并加固 AI 搜索</title>
+    <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/perplexity-builds-and-secures-codex-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>搜索产品如何借代码模型做工程与安全，是可复用的案例。（官方 · OpenAI · 原题 Perplexity builds and secures AI search with Codex and Daybreak）</description>
   </item>
   <item>
-    <title>首尔驾驶模型：真实街道变可编程世界</title>
-    <link>https://huggingface.co/papers/2612.11222</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.11222-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>真实街景转仿真环境，自动驾驶数据闭环新思路。（论文 · HF Papers · 原题 Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds）</description>
+    <title>Millennium 扩大对 OpenAI 模型与专业能力的接入</title>
+    <link>https://openai.com/index/millennium-expands-openai-access</link>
+    <guid isPermaLink="false">openai.com/index/millennium-expands-openai-access-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>金融机构落地路径样本，观察模型能力如何嵌入投研流程。（官方 · OpenAI · 原题 Millennium expands access to OpenAI models and expertise）</description>
   </item>
   <item>
-    <title>Intel Xe3 与 Apple M2 的 bfloat16 差距</title>
-    <link>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</link>
-    <guid isPermaLink="false">carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap-2026-12-08</guid>
-    <pubDate>Tue, 08 Dec 2026 08:53:21 GMT</pubDate>
-    <description>硬件算力对比，影响本地推理选型判断。（社区 · Lobste.rs · 原题 Intel Xe3 vs Apple M2 bfloat16 gap）</description>
+    <title>SPECTER3：面向科学搜索与专利检索的嵌入模型</title>
+    <link>https://huggingface.co/blog/allenai/specter3</link>
+    <guid isPermaLink="false">huggingface.co/blog/allenai/specter3-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 08:20:16 GMT</pubDate>
+    <description>科研与专利场景的检索基座更新，直接影响 RAG 效果上限。（博客 · Hugging Face · 原题 SPECTER3: Embeddings for scientific search and patent retrieval）</description>
   </item>
 </channel>
 </rss>
