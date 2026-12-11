@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 10 Dec 2026 11:53:08 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 12:36:58 GMT</lastBuildDate>
   <item>
-    <title>Hindsight 开源：会学习的 Agent 记忆系统</title>
+    <title>LangBot：让 AI Agent 在聊天中干活的开源框架</title>
+    <link>https://github.com/langbot-app/LangBot</link>
+    <guid isPermaLink="false">github.com/langbot-app/LangBot-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>多平台 Bot 加工作流编排，做对话式 Agent 落地可直接参考。（开源 · GitHub · 原题 langbot-app/LangBot）</description>
+  </item>
+  <item>
+    <title>AI 副业赚钱手册：开源项目合集</title>
+    <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
+    <guid isPermaLink="false">github.com/XiaomingX/ai-money-maker-handbook-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>罗列 AI 变现玩法，适合快速了解副业方向与可行性。（开源 · GitHub · 原题 XiaomingX/ai-money-maker-handbook）</description>
+  </item>
+  <item>
+    <title>Hindsight：会学习的 Agent 记忆系统</title>
     <link>https://github.com/hindsightai/hindsight</link>
-    <guid isPermaLink="false">github.com/hindsightai/hindsight-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>Agent 记忆从检索走向学习，直接影响长任务与个性化产品的架构选型。（开源 · GitHub · 原题 hindsightai/hindsight）</description>
+    <guid isPermaLink="false">github.com/hindsightai/hindsight-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>Agent 长期记忆是当前瓶颈，值得关注其学习式方案。（开源 · GitHub · 原题 hindsightai/hindsight）</description>
   </item>
   <item>
-    <title>Anthropic 推出 Explore：Claude artifacts 应用商店</title>
-    <link>https://claude.com/resources/articles/explore-artifacts</link>
-    <guid isPermaLink="false">claude.com/resources/articles/explore-artifacts-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>artifacts 生态首次平台化，是 Claude 应用分发与商业化的重要信号。（社区 · Hacker News · 原题 Anthropic announces Explore, a Claude artifacts app store）</description>
+    <title>OpenAI 投资旧金山：官方公告</title>
+    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+    <guid isPermaLink="false">openai.com/index/investing-in-san-francisco-housing-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>看 OpenAI 城市级布局，判断其生态与人才投入方向。（官方 · OpenAI · 原题 Investing in San Francisco）</description>
   </item>
   <item>
-    <title>QVAC TranscribePsy2：手机到 GPU 的多语种语音识别</title>
-    <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
-    <guid isPermaLink="false">huggingface.co/blog/qvac/transcribepsy2-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>端侧多语种 ASR 精度提升，为离线语音产品提供新的部署选项。（博客 · Hugging Face · 原题 QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU）</description>
+    <title>OpenAI 致敬人权捍卫者</title>
+    <link>https://openai.com/index/honoring-human-rights-defenders</link>
+    <guid isPermaLink="false">openai.com/index/honoring-human-rights-defenders-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>了解 OpenAI 政策立场与合规叙事，非技术但影响合作。（官方 · OpenAI · 原题 Honoring human rights defenders）</description>
   </item>
   <item>
-    <title>OpenAI 与 Moonshot 合作：提前干预防范暴力危害</title>
-    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-    <guid isPermaLink="false">openai.com/index/violence-interventions-in-chatgpt-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>模型安全从过滤转向前置干预，涉及跨境合规与风控设计思路。（官方 · OpenAI · 原题 OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm）</description>
+    <title>Gemini Transcribe 1 引社区讨论</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>转录能力对比信号，可评估 Gemini 在语音场景的进展。（社区 · Hacker News · 原题 Gemini Transcribe 1）</description>
   </item>
   <item>
-    <title>Google AI Ultra 订阅接入合规编码 Agent</title>
-    <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>订阅权益向第三方 Agent 延伸，反映大模型套餐与工具链的捆绑趋势。（官方 · Google AI · 原题 Try your Google AI Ultra plan in eligible coding agents）</description>
+    <title>OpenAI 补充澳大利亚用户隐私说明</title>
+    <link>https://openai.com/policies/au-privacy-information</link>
+    <guid isPermaLink="false">openai.com/policies/au-privacy-information-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>涉及数据合规细节，面向澳洲市场的产品需留意。（官方 · OpenAI · 原题 Additional privacy information for Australian users）</description>
   </item>
   <item>
-    <title>马自达如何用 OpenAI Astra 重塑汽车设计</title>
-    <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-    <guid isPermaLink="false">openai.com/index/mazda-openai-automotive-design-astra-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>车企落地生成式设计的真实案例，可参考其工作流与 ROI 判断。（官方 · OpenAI · 原题 How Mazda and OpenAI are rethinking automotive design with Astra）</description>
+    <title>DeepMind 发布真实场景高精度转录技术</title>
+    <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
+    <guid isPermaLink="false">deepmind.google/blog/accurate-robust-transcription-for-real-world-audio-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>真实音频转录鲁棒性提升，直接影响语音产品体验。（官方 · DeepMind · 原题 Accurate, robust transcription for real-world audio）</description>
   </item>
   <item>
-    <title>magnitude 开源：把模型拆分到 GPU、内存与 SSD</title>
-    <link>https://github.com/magnitudedev/magnitude</link>
-    <guid isPermaLink="false">github.com/magnitudedev/magnitude-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>异构卸载让普通 Mac/PC 跑大模型，降低本地推理的硬件门槛。（开源 · GitHub · 原题 magnitudedev/magnitude）</description>
+    <title>Google 更新 SynthID 检测器</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>AI 内容水印检测升级，关乎生成内容溯源与合规。（官方 · Google AI · 原题 New updates to SynthID Detector）</description>
   </item>
   <item>
-    <title>Google 为政策制定者联合设计 AI 研究助手</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>AI 进入政策研究流程，预示公共部门采购与可信性要求的变化。（官方 · Google AI · 原题 We’re co-designing an AI research assistant for policymakers.）</description>
-  </item>
-  <item>
-    <title>Simon Willison 摘录 Claude Model 4 原话</title>
-    <link>https://simonwillison.net/2026/Dec/10/claude-model-4/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/10/claude-model-4-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>一手模型表述的精选摘录，快速把握 Claude 4 的定位与边界。（博客 · Simon Willison · 原题 Quoting Claude Model 4）</description>
-  </item>
-  <item>
-    <title>AI 到底耗多少水和电？OpenAI 给出回应</title>
-    <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-    <guid isPermaLink="false">openai.com/index/how-much-water-and-electricity-does-ai-use-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 11:53:08 GMT</pubDate>
-    <description>资源消耗数据是选址、成本与舆论风险的核心依据，值得细读。（官方 · OpenAI + Hacker News · 原题 How much water and electricity does AI use?）</description>
+    <title>Google AI Playground 扩展至更多国家与语言</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/playground-expansion-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
+    <description>降低试用门槛，关注者可提前评估新模型能力。（官方 · Google AI · 原题 Playground is expanding to more countries and languages around the world.）</description>
   </item>
 </channel>
 </rss>
