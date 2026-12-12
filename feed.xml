@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 11 Dec 2026 12:36:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 12:47:05 GMT</lastBuildDate>
   <item>
-    <title>LangBot：让 AI Agent 在聊天中干活的开源框架</title>
-    <link>https://github.com/langbot-app/LangBot</link>
-    <guid isPermaLink="false">github.com/langbot-app/LangBot-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>多平台 Bot 加工作流编排，做对话式 Agent 落地可直接参考。（开源 · GitHub · 原题 langbot-app/LangBot）</description>
+    <title>ARTEX：开源自托管自主渗透测试系统</title>
+    <link>https://github.com/BaaRai/ARTEX</link>
+    <guid isPermaLink="false">github.com/BaaRai/ARTEX-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>模型无关、证据可溯，安全团队可自部署验证AI渗透测试实效。（开源 · GitHub · 原题 BaaRai/ARTEX）</description>
   </item>
   <item>
-    <title>AI 副业赚钱手册：开源项目合集</title>
-    <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
-    <guid isPermaLink="false">github.com/XiaomingX/ai-money-maker-handbook-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>罗列 AI 变现玩法，适合快速了解副业方向与可行性。（开源 · GitHub · 原题 XiaomingX/ai-money-maker-handbook）</description>
+    <title>Cloudflare开源编码代理安全审计技能</title>
+    <link>https://github.com/cloudflare/security-audit-skill</link>
+    <guid isPermaLink="false">github.com/cloudflare/security-audit-skill-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>多阶段审计加机器可读结论，为Agent安全流程提供可复用范式。（开源 · GitHub · 原题 cloudflare/security-audit-skill）</description>
   </item>
   <item>
-    <title>Hindsight：会学习的 Agent 记忆系统</title>
-    <link>https://github.com/hindsightai/hindsight</link>
-    <guid isPermaLink="false">github.com/hindsightai/hindsight-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>Agent 长期记忆是当前瓶颈，值得关注其学习式方案。（开源 · GitHub · 原题 hindsightai/hindsight）</description>
+    <title>context-mode：把工具输出移出Agent上下文</title>
+    <link>https://github.com/mksglu/context-mode</link>
+    <guid isPermaLink="false">github.com/mksglu/context-mode-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>本地SQLite检索替代上下文塞入，直接降低编码Agent成本与失真。（开源 · GitHub · 原题 mksglu/context-mode）</description>
   </item>
   <item>
-    <title>OpenAI 投资旧金山：官方公告</title>
-    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
-    <guid isPermaLink="false">openai.com/index/investing-in-san-francisco-housing-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>看 OpenAI 城市级布局，判断其生态与人才投入方向。（官方 · OpenAI · 原题 Investing in San Francisco）</description>
+    <title>OpenAI发布GPT-6.3 Astra</title>
+    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+    <guid isPermaLink="false">openai.com/index/introducing-gpt-6-3-astra-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>新旗舰模型规格与能力变化，决定后续产品与成本基线。（官方 · OpenAI + Hacker News · 原题 Introducing GPT‑6.3 Astra）</description>
   </item>
   <item>
-    <title>OpenAI 致敬人权捍卫者</title>
-    <link>https://openai.com/index/honoring-human-rights-defenders</link>
-    <guid isPermaLink="false">openai.com/index/honoring-human-rights-defenders-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>了解 OpenAI 政策立场与合规叙事，非技术但影响合作。（官方 · OpenAI · 原题 Honoring human rights defenders）</description>
+    <title>密码学研究者的联合声明</title>
+    <link>https://cryptography-letter.ai/</link>
+    <guid isPermaLink="false">cryptography-letter.ai-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>学界对AI与密码学边界的表态，影响安全假设与合规讨论。（社区 · Lobste.rs · 原题 A Statement from Cryptography Researchers）</description>
   </item>
   <item>
-    <title>Gemini Transcribe 1 引社区讨论</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>转录能力对比信号，可评估 Gemini 在语音场景的进展。（社区 · Hacker News · 原题 Gemini Transcribe 1）</description>
+    <title>DeepMind用AI缓解电网拥堵</title>
+    <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
+    <guid isPermaLink="false">deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>AI落地能源调度的真实案例，展示基础设施级应用路径。（官方 · DeepMind · 原题 Easing power grid congestion）</description>
   </item>
   <item>
-    <title>OpenAI 补充澳大利亚用户隐私说明</title>
-    <link>https://openai.com/policies/au-privacy-information</link>
-    <guid isPermaLink="false">openai.com/policies/au-privacy-information-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>涉及数据合规细节，面向澳洲市场的产品需留意。（官方 · OpenAI · 原题 Additional privacy information for Australian users）</description>
+    <title>Dario Amodei被指借TRACE Act打压开源LLM</title>
+    <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+    <guid isPermaLink="false">impidev.substack.com/p/anthropic-ceo-dario-amodei-wants-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>监管与开源的冲突信号，关乎开源模型合规与生态走向。（社区 · Hacker News · 原题 Dario Amodei wants to destroy open LLMs through the TRACE Act?）</description>
   </item>
   <item>
-    <title>DeepMind 发布真实场景高精度转录技术</title>
-    <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/</link>
-    <guid isPermaLink="false">deepmind.google/blog/accurate-robust-transcription-for-real-world-audio-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>真实音频转录鲁棒性提升，直接影响语音产品体验。（官方 · DeepMind · 原题 Accurate, robust transcription for real-world audio）</description>
+    <title>Datasette新增GraphQL支持与Agent查询组装</title>
+    <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>数据工具与Agent结合的具体实践，可借鉴查询编排思路。（博客 · Simon Willison · 原题 Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)）</description>
   </item>
   <item>
-    <title>Google 更新 SynthID 检测器</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>AI 内容水印检测升级，关乎生成内容溯源与合规。（官方 · Google AI · 原题 New updates to SynthID Detector）</description>
+    <title>Simon Willison评GPT-6.3 Astra</title>
+    <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/gpt-63-astra-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>一线开发者的实测视角，比官方发布更能揭示实际可用性。（博客 · Simon Willison · 原题 GPT-6.3 Astra）</description>
   </item>
   <item>
-    <title>Google AI Playground 扩展至更多国家与语言</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/playground-expansion/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/playground-expansion-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 12:36:58 GMT</pubDate>
-    <description>降低试用门槛，关注者可提前评估新模型能力。（官方 · Google AI · 原题 Playground is expanding to more countries and languages around the world.）</description>
+    <title>Mozilla用GPT-6 Cyber发现146个Firefox漏洞</title>
+    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/mozilla-firefox-security-2026-12-12</guid>
+    <pubDate>Sat, 12 Dec 2026 12:47:05 GMT</pubDate>
+    <description>AI漏洞挖掘的量化战果，验证安全场景的真实生产力。（官方 · OpenAI · 原题 How Mozilla used GPT-6 Cyber to find 146 Firefox bugs）</description>
   </item>
 </channel>
 </rss>
