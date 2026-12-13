@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>提要 · 第 160 期 · 2026-12-13</title>
+<meta name="description" content="每天替你把 AI 世界读一遍，只留提要。每日 Top 10 AI 资讯，每条一句「为什么值得读」。">
+<meta property="og:title" content="提要 · AI DAILY DIGEST">
+<meta property="og:description" content="每天替你把 AI 世界读一遍，只留提要。">
+<link rel="alternate" type="application/rss+xml" title="提要" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23161412'/%3E%3Ctext x='50' y='72' font-size='62' text-anchor='middle' fill='%23c9a962' font-family='serif'%3E%E6%8F%90%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#f7f3ec; --ink:#1c1a17; --ink2:#57524a; --mut:#8d867b;
+  --gold:#8f6f2e; --line:#e2dbce; --line2:#cfc6b4;
+}
+@media (prefers-color-scheme: dark){
+  :root{--paper:#161412; --ink:#e8e2d6; --ink2:#b0a897; --mut:#7d7669; --gold:#c9a962; --line:#2b2823; --line2:#3d382f;}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font:16px/1.75 Georgia,"Songti SC","STSong","Noto Serif SC","Source Han Serif SC","SimSun",serif;
+}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:720px; margin:0 auto; padding:0 22px 72px}
+
+/* ── 刊头 ── */
+header{text-align:center; padding:52px 0 0}
+.masthead{font-size:56px; line-height:1.1; letter-spacing:.18em; margin:0; font-weight:700; text-indent:.18em}
+.tagline{font-size:11px; letter-spacing:.42em; text-indent:.42em; color:var(--gold); margin:10px 0 0; text-transform:uppercase}
+.rule{border:0; border-top:1px solid var(--ink); margin:26px 0 0; position:relative}
+.rule+.rule{border-top:1px solid var(--line2); margin-top:3px}
+.issue{display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; font-size:12.5px; color:var(--ink2); padding:10px 0; letter-spacing:.06em}
+.issue b{color:var(--ink); font-weight:400}
+.motto{font-size:14px; color:var(--ink2); margin:34px 0 0; letter-spacing:.12em}
+
+/* ── 头条 ── */
+.lead{margin:44px 0 8px; padding-bottom:36px; border-bottom:1px solid var(--line)}
+.kind{font-size:11px; letter-spacing:.28em; color:var(--gold); margin-bottom:12px}
+.lead h2{font-size:30px; line-height:1.45; margin:0 0 10px; font-weight:700}
+.lead h2 a:hover,.item h3 a:hover{border-bottom:1px solid var(--gold)}
+.orig{font-size:13px; color:var(--mut); font-style:italic; margin-bottom:10px; overflow-wrap:anywhere}
+.why{font-size:15px; color:var(--ink2); margin:8px 0 0}
+.why::before{content:"── "; color:var(--gold)}
+
+/* ── 条目 ── */
+.item{display:flex; gap:20px; padding:30px 0; border-bottom:1px solid var(--line)}
+.no{font-size:26px; color:var(--line2); font-style:italic; min-width:44px; line-height:1.3}
+.item h3{font-size:19.5px; line-height:1.5; margin:0 0 6px; font-weight:700}
+.item .why{font-size:14px}
+.item .kind{margin-bottom:8px}
+
+/* ── 订阅 ── */
+.subscribe{margin:56px 0 0; padding:34px 30px; border:1px solid var(--line2); text-align:center}
+.subscribe h4{margin:0 0 8px; font-size:17px; letter-spacing:.2em}
+.subscribe p{margin:0 0 18px; font-size:13.5px; color:var(--ink2)}
+.rss{display:inline-block; border:1px solid var(--gold); color:var(--gold); padding:9px 26px; font-size:13px; letter-spacing:.18em; cursor:pointer; background:none; font-family:inherit}
+.rss:hover{background:var(--gold); color:var(--paper)}
+.hint{font-size:12px; color:var(--mut); margin-top:12px; overflow-wrap:anywhere}
+
+/* ── 候选池 / 往期 ── */
+details{margin-top:48px}
+summary{cursor:pointer; font-size:13px; color:var(--mut); letter-spacing:.1em}
+.row{padding:7px 0; border-bottom:1px solid var(--line); font-size:13.5px; overflow-wrap:anywhere}
+.row span{color:var(--line2); font-style:italic; margin-right:6px}
+.row em{color:var(--mut); font-size:12px; font-style:normal; margin-left:6px}
+.row a:hover{color:var(--gold)}
+.past{display:flex; flex-direction:column; gap:6px; padding-top:10px; font-size:13.5px}
+.past a:hover{color:var(--gold)}
+
+footer{margin-top:64px; padding-top:18px; border-top:1px solid var(--ink); font-size:12px; color:var(--mut); display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; letter-spacing:.05em}
+footer a{border-bottom:1px solid var(--line2)}
+footer a:hover{color:var(--gold)}
+
+@media (max-width:520px){
+  .masthead{font-size:42px}
+  .lead h2{font-size:24px}
+  .item{gap:14px}
+  .no{min-width:34px; font-size:21px}
+}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1 class="masthead">提要</h1>
+  <p class="tagline">AI DAILY DIGEST</p>
+  <hr class="rule"><hr class="rule">
+  <div class="issue">
+    <span>第 <b>160</b> 期</span>
+    <span>2026 年 12 月 13 日 · 星期日</span>
+    <span>9 源 59 条 → 精选 <b>10</b></span>
+  </div>
+  <p class="motto">每天替你把 AI 世界读一遍，只留提要。</p>
+</header>
+
+<main>
+
+<article class="lead">
+  <div class="kind">今日头条 · 开源 · GitHub</div>
+  <h2><a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">Cloudflare 开源安全审计 Agent 技能，支持机器可读结果</a></h2>
+  <div class="orig">cloudflare/security-audit-skill</div>
+  <p class="why">把多阶段安全审计封装成可复用 Agent 技能，安全与 AI 工程团队可直接接入。</p>
+</article>
+
+<article class="item">
+  <div class="no">02</div>
+  <div class="body">
+    <div class="kind">开源 · GitHub</div>
+    <h3><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">context-mode：把工具输出移出 Agent 上下文窗口的本地插件</a></h3>
+    <div class="orig">mksglu/context-mode</div>
+    <p class="why">用 SQLite FTS5 做检索替代塞满上下文，长任务 Agent 的实用降本方案。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">03</div>
+  <div class="body">
+    <div class="kind">开源 · GitHub</div>
+    <h3><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">ponytail：让 AI Agent 像最懒的资深工程师那样思考</a></h3>
+    <div class="orig">DietrichGebert/ponytail</div>
+    <p class="why">以「不写代码」为约束的提示思路，对减少过度工程有直接参考价值。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">04</div>
+  <div class="body">
+    <div class="kind">官方 · OpenAI</div>
+    <h3><a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT‑6.3 Astra</a></h3>
+    <div class="orig">Introducing GPT‑6.3 Astra</div>
+    <p class="why">新一代旗舰模型发布，直接决定接下来产品选型与成本基线。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">05</div>
+  <div class="body">
+    <div class="kind">官方 · DeepMind</div>
+    <h3><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener noreferrer">DeepMind 用 AI 缓解电网拥堵</a></h3>
+    <div class="orig">Easing power grid congestion</div>
+    <p class="why">AI 落地能源基础设施的样本，关注算力能耗与电网约束的人必读。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">06</div>
+  <div class="body">
+    <div class="kind">博客 · Simon Willison</div>
+    <h3><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">Simon Willison：为 Datasette 添加 GraphQL 并组装查询</a></h3>
+    <div class="orig">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</div>
+    <p class="why">一手工程笔记，展示 Agent 辅助下 API 与查询层如何渐进演进。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">07</div>
+  <div class="body">
+    <div class="kind">博客 · Simon Willison</div>
+    <h3><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener noreferrer">Simon Willison 评 GPT-6.3 Astra</a></h3>
+    <div class="orig">GPT-6.3 Astra</div>
+    <p class="why">少见的实测视角，比官方发布稿更能判断模型真实能力边界。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">08</div>
+  <div class="body">
+    <div class="kind">社区 · Lobste.rs</div>
+    <h3><a href="https://cryptography-letter.ai/" target="_blank" rel="noopener noreferrer">密码学研究者的联合声明</a></h3>
+    <div class="orig">A Statement from Cryptography Researchers</div>
+    <p class="why">涉及密码学与 AI 安全治理的立场文件，影响后续合规与协议讨论。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">09</div>
+  <div class="body">
+    <div class="kind">官方 · OpenAI</div>
+    <h3><a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞</a></h3>
+    <div class="orig">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</div>
+    <p class="why">迄今规模较大的真实漏洞挖掘案例，安全团队可据此评估 AI 审计 ROI。</p>
+  </div>
+</article>
+
+<article class="item">
+  <div class="no">10</div>
+  <div class="body">
+    <div class="kind">官方 · OpenAI</div>
+    <h3><a href="https://openai.com/index/investing-in-san-francisco-housing" target="_blank" rel="noopener noreferrer">OpenAI 宣布投资旧金山</a></h3>
+    <div class="orig">Investing in San Francisco</div>
+    <p class="why">头部实验室与城市绑定的信号，关系人才、算力与政策资源的流向。</p>
+  </div>
+</article>
+
+<section class="subscribe">
+  <h4>订　阅</h4>
+  <p>每天早晨八点（北京时间）自动出刊。用任意 RSS 阅读器（Follow、Feedly、NetNewsWire）即可订阅。</p>
+  <button class="rss" id="rss-btn" type="button">复制 RSS 订阅链接</button>
+  <div class="hint" id="rss-hint">feed.xml</div>
+</section>
+
+<details>
+  <summary>完整候选池（58 条，按分数排序，展示前 60）</summary>
+  <div class="row"><span>01</span> <a href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener noreferrer">cloudflare/security-audit-skill</a> <em>开源 · 100 分</em></div>
+<div class="row"><span>02</span> <a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer">mksglu/context-mode</a> <em>开源 · 88 分</em></div>
+<div class="row"><span>03</span> <a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">DietrichGebert/ponytail</a> <em>开源 · 74 分</em></div>
+<div class="row"><span>04</span> <a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">BaaRai/ARTEX</a> <em>开源 · 73 分</em></div>
+<div class="row"><span>05</span> <a href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer">Introducing GPT‑6.3 Astra</a> <em>官方 · 65 分</em></div>
+<div class="row"><span>06</span> <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/" target="_blank" rel="noopener noreferrer">Easing power grid congestion</a> <em>官方 · 59 分</em></div>
+<div class="row"><span>07</span> <a href="https://github.com/langbot-app/LangBot" target="_blank" rel="noopener noreferrer">langbot-app/LangBot</a> <em>开源 · 59 分</em></div>
+<div class="row"><span>08</span> <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener noreferrer">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a> <em>博客 · 56 分</em></div>
+<div class="row"><span>09</span> <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra</a> <em>博客 · 55 分</em></div>
+<div class="row"><span>10</span> <a href="https://cryptography-letter.ai/" target="_blank" rel="noopener noreferrer">A Statement from Cryptography Researchers</a> <em>社区 · 55 分</em></div>
+<div class="row"><span>11</span> <a href="https://openai.com/business/customer-stories/mozilla-firefox-security" target="_blank" rel="noopener noreferrer">How Mozilla used GPT-6 Cyber to find 146 Firefox bugs</a> <em>官方 · 54 分</em></div>
+<div class="row"><span>12</span> <a href="https://openai.com/index/investing-in-san-francisco-housing" target="_blank" rel="noopener noreferrer">Investing in San Francisco</a> <em>官方 · 50 分</em></div>
+<div class="row"><span>13</span> <a href="https://openai.com/index/honoring-human-rights-defenders" target="_blank" rel="noopener noreferrer">Honoring human rights defenders</a> <em>官方 · 49 分</em></div>
+<div class="row"><span>14</span> <a href="https://openface.co/" target="_blank" rel="noopener noreferrer">OpenFace – A permanent archive for open-source AI models</a> <em>社区 · 49 分</em></div>
+<div class="row"><span>15</span> <a href="https://openai.com/policies/au-privacy-information" target="_blank" rel="noopener noreferrer">Additional privacy information for Australian users</a> <em>官方 · 48 分</em></div>
+<div class="row"><span>16</span> <a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" target="_blank" rel="noopener noreferrer">Accurate, robust transcription for real-world audio</a> <em>官方 · 48 分</em></div>
+<div class="row"><span>17</span> <a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener noreferrer">New updates to SynthID Detector</a> <em>官方 · 48 分</em></div>
+<div class="row"><span>18</span> <a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/" target="_blank" rel="noopener noreferrer">Playground is expanding to more countries and languages around the world.</a> <em>官方 · 48 分</em></div>
+<div class="row"><span>19</span> <a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener noreferrer">Search Live adds new visual responses for your voice conversations.</a> <em>官方 · 48 分</em></div>
+<div class="row"><span>20</span> <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/" target="_blank" rel="noopener noreferrer">Our work with the Farm Bureau to support U.S. farmers</a> <em>官方 · 47 分</em></div>
+<div class="row"><span>21</span> <a href="https://huggingface.co/blog/training-swarms-part-2" target="_blank" rel="noopener noreferrer">Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?</a> <em>博客 · 47 分</em></div>
+<div class="row"><span>22</span> <a href="https://huggingface.co/blog/hf-s3ream" target="_blank" rel="noopener noreferrer">Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets</a> <em>博客 · 47 分</em></div>
+<div class="row"><span>23</span> <a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noopener noreferrer">AlphaFold Kinome: Mapping the internal wiring of the cell</a> <em>官方 · 46 分</em></div>
+<div class="row"><span>24</span> <a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models" target="_blank" rel="noopener noreferrer">The Open Data Behind Nemotron Models</a> <em>博客 · 45 分</em></div>
+<div class="row"><span>25</span> <a href="https://huggingface.co/blog/allenai/google-cloud-neurips" target="_blank" rel="noopener noreferrer">Training the next Olmo with Google Cloud TPUs</a> <em>博客 · 43 分</em></div>
+<div class="row"><span>26</span> <a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener noreferrer">zed-industries/gpui</a> <em>开源 · 35 分</em></div>
+<div class="row"><span>27</span> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/" target="_blank" rel="noopener noreferrer">Gemini Transcribe 1</a> <em>社区 · 34 分</em></div>
+<div class="row"><span>28</span> <a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98" target="_blank" rel="noopener noreferrer">OpenAI reportedly sees major revenue slowdown</a> <em>社区 · 29 分</em></div>
+<div class="row"><span>29</span> <a href="https://huggingface.co/papers/2612.17181" target="_blank" rel="noopener noreferrer">3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</a> <em>论文 · 28 分</em></div>
+<div class="row"><span>30</span> <a href="https://news.ycombinator.com/item?id=50859956" target="_blank" rel="noopener noreferrer">Ask HN: Why doesn't Anthropic ship a software factory?</a> <em>社区 · 23 分</em></div>
+<div class="row"><span>31</span> <a href="https://huggingface.co/papers/2612.17246" target="_blank" rel="noopener noreferrer">Understanding and Harnessing Latent Knowledge in Large Foundation Models</a> <em>论文 · 19 分</em></div>
+<div class="row"><span>32</span> <a href="https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf" target="_blank" rel="noopener noreferrer">OpenAI claims a proof of Schanuel's conjecture [pdf]</a> <em>社区 · 16 分</em></div>
+<div class="row"><span>33</span> <a href="https://claude.com/pricing" target="_blank" rel="noopener noreferrer">Claude Ultra Plan now only 10x Pro</a> <em>社区 · 11 分</em></div>
+<div class="row"><span>34</span> <a href="https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds" target="_blank" rel="noopener noreferrer">Anthropic employees using newfound wealth to build sprawling doomsday compounds</a> <em>社区 · 10 分</em></div>
+<div class="row"><span>35</span> <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a> <em>开源 · 10 分</em></div>
+<div class="row"><span>36</span> <a href="https://huggingface.co/papers/2612.16918" target="_blank" rel="noopener noreferrer">MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos</a> <em>论文 · 8 分</em></div>
+<div class="row"><span>37</span> <a href="https://huggingface.co/papers/2612.16851" target="_blank" rel="noopener noreferrer">Planopolis: From a Single Layout to a Realistic 3D Urban World</a> <em>论文 · 6 分</em></div>
+<div class="row"><span>38</span> <a href="https://github.com/weave-os/router" target="_blank" rel="noopener noreferrer">weave-os/router</a> <em>开源 · 5 分</em></div>
+<div class="row"><span>39</span> <a href="https://huggingface.co/papers/2612.17336" target="_blank" rel="noopener noreferrer">Agentic Video Motion Editing with Point Tracks</a> <em>论文 · 5 分</em></div>
+<div class="row"><span>40</span> <a href="https://huggingface.co/papers/2612.15230" target="_blank" rel="noopener noreferrer">Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement</a> <em>论文 · 5 分</em></div>
+<div class="row"><span>41</span> <a href="https://huggingface.co/papers/2612.16694" target="_blank" rel="noopener noreferrer">Edit What Matters: Context-Aware Sparse Inference for Visual Editing</a> <em>论文 · 5 分</em></div>
+<div class="row"><span>42</span> <a href="https://huggingface.co/papers/2612.17132" target="_blank" rel="noopener noreferrer">Real-Time VLAs with World Model Foresight</a> <em>论文 · 4 分</em></div>
+<div class="row"><span>43</span> <a href="https://aistudio.google.com/docs/changelog" target="_blank" rel="noopener noreferrer">Google raises Gemini 4 prices by 25%</a> <em>社区 · 2 分</em></div>
+<div class="row"><span>44</span> <a href="https://huggingface.co/papers/2612.17162" target="_blank" rel="noopener noreferrer">DONK: Multiplayer World Models with Generative World State</a> <em>论文 · 1 分</em></div>
+<div class="row"><span>45</span> <a href="https://huggingface.co/papers/2612.17284" target="_blank" rel="noopener noreferrer">Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</a> <em>论文 · 1 分</em></div>
+<div class="row"><span>46</span> <a href="https://www.signalandnoise.email/projects/geb-astra/" target="_blank" rel="noopener noreferrer">Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds</a> <em>社区 · 1 分</em></div>
+<div class="row"><span>47</span> <a href="https://github.com/A79-ai/ampup-memory" target="_blank" rel="noopener noreferrer">Show HN: Local agent memory that learns from agent trajectories, in Rust</a> <em>社区 · 1 分</em></div>
+<div class="row"><span>48</span> <a href="https://huggingface.co/papers/2612.16400" target="_blank" rel="noopener noreferrer">B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents</a> <em>论文 · 1 分</em></div>
+<div class="row"><span>49</span> <a href="https://huggingface.co/papers/2612.15277" target="_blank" rel="noopener noreferrer">Steer-S1: Scaling World-Action Models via Steerability Pretraining</a> <em>论文 · 1 分</em></div>
+<div class="row"><span>50</span> <a href="https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/" target="_blank" rel="noopener noreferrer">Anthropic to join Nasdaq 100 on December 21</a> <em>社区 · 0 分</em></div>
+<div class="row"><span>51</span> <a href="https://www.bbc.com/news/articles/c3wyz2rkgrx0o" target="_blank" rel="noopener noreferrer">Canadian province sues OpenAI over Tumbler Ridge school shooting</a> <em>社区 · 0 分</em></div>
+<div class="row"><span>52</span> <a href="https://huggingface.co/papers/2612.16496" target="_blank" rel="noopener noreferrer">Unlocking Compositional Visual Generation via Reinforcement Learning</a> <em>论文 · 0 分</em></div>
+<div class="row"><span>53</span> <a href="https://huggingface.co/papers/2612.14114" target="_blank" rel="noopener noreferrer">Preserving Task Principles in Recursive Self-Play</a> <em>论文 · 0 分</em></div>
+<div class="row"><span>54</span> <a href="https://huggingface.co/papers/2612.15931" target="_blank" rel="noopener noreferrer">How to Train a Frontier LLM-based ASR Model</a> <em>论文 · 0 分</em></div>
+<div class="row"><span>55</span> <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/" target="_blank" rel="noopener noreferrer">Three.js demo made with GPT 6.3 featuring Global Illumination in WebGL</a> <em>社区 · 0 分</em></div>
+<div class="row"><span>56</span> <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener noreferrer">OpenAI reportedly sees major revenue slowdown</a> <em>社区 · 0 分</em></div>
+<div class="row"><span>57</span> <a href="https://github.com/CopilotKit/OpenBot" target="_blank" rel="noopener noreferrer">CopilotKit/OpenBot</a> <em>开源 · 0 分</em></div>
+<div class="row"><span>58</span> <a href="https://arxiv.org/abs/2509.24372" target="_blank" rel="noopener noreferrer">Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning</a> <em>社区 · 0 分</em></div>
+</details>
+
+<details open>
+  <summary>往期（159 期）</summary>
+  <div class="past"><a href="archive/2026-12-12.html">第 159 期 · 2026-12-12</a>
+<a href="archive/2026-12-11.html">第 158 期 · 2026-12-11</a>
+<a href="archive/2026-12-10.html">第 157 期 · 2026-12-10</a>
+<a href="archive/2026-12-09.html">第 156 期 · 2026-12-09</a>
+<a href="archive/2026-12-08.html">第 155 期 · 2026-12-08</a>
+<a href="archive/2026-12-07.html">第 154 期 · 2026-12-07</a>
+<a href="archive/2026-12-06.html">第 153 期 · 2026-12-06</a>
+<a href="archive/2026-12-05.html">第 152 期 · 2026-12-05</a>
+<a href="archive/2026-12-04.html">第 151 期 · 2026-12-04</a>
+<a href="archive/2026-12-03.html">第 150 期 · 2026-12-03</a>
+<a href="archive/2026-12-01.html">第 149 期 · 2026-12-01</a>
+<a href="archive/2026-11-30.html">第 148 期 · 2026-11-30</a>
+<a href="archive/2026-11-29.html">第 147 期 · 2026-11-29</a>
+<a href="archive/2026-11-28.html">第 146 期 · 2026-11-28</a>
+<a href="archive/2026-11-27.html">第 145 期 · 2026-11-27</a>
+<a href="archive/2026-11-26.html">第 144 期 · 2026-11-26</a>
+<a href="archive/2026-11-25.html">第 143 期 · 2026-11-25</a>
+<a href="archive/2026-11-24.html">第 142 期 · 2026-11-24</a>
+<a href="archive/2026-11-23.html">第 141 期 · 2026-11-23</a>
+<a href="archive/2026-11-22.html">第 140 期 · 2026-11-22</a>
+<a href="archive/2026-11-21.html">第 139 期 · 2026-11-21</a>
+<a href="archive/2026-11-20.html">第 138 期 · 2026-11-20</a>
+<a href="archive/2026-11-19.html">第 137 期 · 2026-11-19</a>
+<a href="archive/2026-11-18.html">第 136 期 · 2026-11-18</a>
+<a href="archive/2026-11-17.html">第 135 期 · 2026-11-17</a>
+<a href="archive/2026-11-16.html">第 134 期 · 2026-11-16</a>
+<a href="archive/2026-11-15.html">第 133 期 · 2026-11-15</a>
+<a href="archive/2026-11-14.html">第 132 期 · 2026-11-14</a>
+<a href="archive/2026-11-13.html">第 131 期 · 2026-11-13</a>
+<a href="archive/2026-11-12.html">第 130 期 · 2026-11-12</a></div>
+</details>
+</main>
+
+<footer>
+  <span>提要 · 抓取 → 去重 → 打分 → 精选，每日自动出刊</span>
+  <span><a href="https://github.com/hannahlovegood/tiyao" target="_blank" rel="noopener noreferrer">源码</a> · <a href="feed.xml">RSS</a></span>
+</footer>
+
+</div>
+<script>
+(function(){
+  var btn=document.getElementById('rss-btn'),hint=document.getElementById('rss-hint');
+  var url=new URL('feed.xml',location.href).href;
+  hint.textContent=url;
+  btn.addEventListener('click',function(){
+    function ok(){btn.textContent='已复制 ✓';setTimeout(function(){btn.textContent='复制 RSS 订阅链接'},1600)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(ok,function(){fallback()})}
+    else{fallback()}
+    function fallback(){
+      try{var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);ok()}
+      catch(e){hint.textContent='请手动复制：'+url}
+    }
+  });
+})();
+</script>
+</body>
+</html>
