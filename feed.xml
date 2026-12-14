@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 13 Dec 2026 10:36:30 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:20:54 GMT</lastBuildDate>
   <item>
-    <title>Cloudflare 开源安全审计 Agent 技能，支持机器可读结果</title>
-    <link>https://github.com/cloudflare/security-audit-skill</link>
-    <guid isPermaLink="false">github.com/cloudflare/security-audit-skill-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>把多阶段安全审计封装成可复用 Agent 技能，安全与 AI 工程团队可直接接入。（开源 · GitHub · 原题 cloudflare/security-audit-skill）</description>
+    <title>HeyGen 开源 AI 视频编辑器 HyperFrames</title>
+    <link>https://github.com/heygen-com/hyperframes</link>
+    <guid isPermaLink="false">github.com/heygen-com/hyperframes-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>可剪辑自有素材，也能用 Claude Code 等生成和重制视频，值得试用。（开源 · GitHub · 原题 heygen-com/hyperframes）</description>
   </item>
   <item>
-    <title>context-mode：把工具输出移出 Agent 上下文窗口的本地插件</title>
-    <link>https://github.com/mksglu/context-mode</link>
-    <guid isPermaLink="false">github.com/mksglu/context-mode-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>用 SQLite FTS5 做检索替代塞满上下文，长任务 Agent 的实用降本方案。（开源 · GitHub · 原题 mksglu/context-mode）</description>
+    <title>Simon Willison：GPT-6.3 Astra 视频与 3D 建模强悍</title>
+    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/13/astra-is-a-beast-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>一线开发者实测新模型在视频与 3D 上的表现，可作选型参考。（博客 · Simon Willison · 原题 GPT-6.3 Astra is a beast at video creation and 3D modeling）</description>
   </item>
   <item>
-    <title>ponytail：让 AI Agent 像最懒的资深工程师那样思考</title>
-    <link>https://github.com/DietrichGebert/ponytail</link>
-    <guid isPermaLink="false">github.com/DietrichGebert/ponytail-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>以「不写代码」为约束的提示思路，对减少过度工程有直接参考价值。（开源 · GitHub · 原题 DietrichGebert/ponytail）</description>
+    <title>OpenAI 宣称证明 Schanuel 猜想</title>
+    <link>https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf</link>
+    <guid isPermaLink="false">github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>若成立将震动数论，也检验 AI 在数学证明上的真实边界。（社区 · Hacker News · 原题 OpenAI claims a proof of Schanuel's conjecture [pdf]）</description>
   </item>
   <item>
-    <title>OpenAI 发布 GPT‑6.3 Astra</title>
+    <title>OpenAI 发布 GPT-6.3 Astra</title>
     <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-    <guid isPermaLink="false">openai.com/index/introducing-gpt-6-3-astra-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>新一代旗舰模型发布，直接决定接下来产品选型与成本基线。（官方 · OpenAI · 原题 Introducing GPT‑6.3 Astra）</description>
+    <guid isPermaLink="false">openai.com/index/introducing-gpt-6-3-astra-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>官方发布新模型，是评估能力、定价与 API 变化的直接依据。（官方 · OpenAI · 原题 Introducing GPT‑6.3 Astra）</description>
   </item>
   <item>
-    <title>DeepMind 用 AI 缓解电网拥堵</title>
+    <title>HN 讨论：有人用 Claude 写过复杂软件系统吗</title>
+    <link>https://news.ycombinator.com/item?id=50876719</link>
+    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>一线开发者分享真实工程经验，帮你判断 Claude 能否扛住复杂项目。（社区 · Hacker News · 原题 Ask HN: Has anyone written a complex software system with Claude?）</description>
+  </item>
+  <item>
+    <title>DeepMind 缓解电网拥堵</title>
     <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link>
-    <guid isPermaLink="false">deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>AI 落地能源基础设施的样本，关注算力能耗与电网约束的人必读。（官方 · DeepMind · 原题 Easing power grid congestion）</description>
+    <guid isPermaLink="false">deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>AI 落地电力调度，是能源与基础设施场景的实用案例。（官方 · DeepMind · 原题 Easing power grid congestion）</description>
   </item>
   <item>
-    <title>Simon Willison：为 Datasette 添加 GraphQL 并组装查询</title>
+    <title>一门没人用的语言</title>
+    <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
+    <guid isPermaLink="false">lucumr.pocoo.org/2026/12/13/a-language-for-nobody-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>反思编程语言设计与采用率，对工具选型和生态判断有启发。（社区 · Lobste.rs · 原题 A Language For Nobody）</description>
+  </item>
+  <item>
+    <title>Datasette 加入 GraphQL 支持与 Agent 查询拼装</title>
     <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>一手工程笔记，展示 Agent 辅助下 API 与查询层如何渐进演进。（博客 · Simon Willison · 原题 Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>展示数据工具与 Agent 结合的新范式，可借鉴到自己的产品。（博客 · Simon Willison · 原题 Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)）</description>
   </item>
   <item>
     <title>Simon Willison 评 GPT-6.3 Astra</title>
     <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/gpt-63-astra-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>少见的实测视角，比官方发布稿更能判断模型真实能力边界。（博客 · Simon Willison · 原题 GPT-6.3 Astra）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/11/gpt-63-astra-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>独立开发者视角的快速评测，补充官方发布之外的实际体验。（博客 · Simon Willison · 原题 GPT-6.3 Astra）</description>
   </item>
   <item>
-    <title>密码学研究者的联合声明</title>
+    <title>密码学研究者联合声明</title>
     <link>https://cryptography-letter.ai/</link>
-    <guid isPermaLink="false">cryptography-letter.ai-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>涉及密码学与 AI 安全治理的立场文件，影响后续合规与协议讨论。（社区 · Lobste.rs · 原题 A Statement from Cryptography Researchers）</description>
-  </item>
-  <item>
-    <title>Mozilla 用 GPT-6 Cyber 发现 146 个 Firefox 漏洞</title>
-    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/mozilla-firefox-security-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>迄今规模较大的真实漏洞挖掘案例，安全团队可据此评估 AI 审计 ROI。（官方 · OpenAI · 原题 How Mozilla used GPT-6 Cyber to find 146 Firefox bugs）</description>
-  </item>
-  <item>
-    <title>OpenAI 宣布投资旧金山</title>
-    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
-    <guid isPermaLink="false">openai.com/index/investing-in-san-francisco-housing-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 10:36:30 GMT</pubDate>
-    <description>头部实验室与城市绑定的信号，关系人才、算力与政策资源的流向。（官方 · OpenAI · 原题 Investing in San Francisco）</description>
+    <guid isPermaLink="false">cryptography-letter.ai-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 11:20:54 GMT</pubDate>
+    <description>密码学界集体发声，涉及 AI 与安全议题，值得关注其立场。（社区 · Lobste.rs · 原题 A Statement from Cryptography Researchers）</description>
   </item>
 </channel>
 </rss>
