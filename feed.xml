@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 15 Dec 2026 17:24:10 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:28:51 GMT</lastBuildDate>
   <item>
     <title>HeyGen 开源 AI 视频编辑器 HyperFrames</title>
     <link>https://github.com/heygen-com/hyperframes</link>
     <guid isPermaLink="false">github.com/heygen-com/hyperframes-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>支持 Claude Code、Codex 直接剪辑与重制视频，可自建视频工作流。（开源 · GitHub · 原题 heygen-com/hyperframes）</description>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>可编辑自有素材，也能用 Claude Code 等工具重制视频，值得关注开源视频工作流。（开源 · GitHub · 原题 heygen-com/hyperframes）</description>
   </item>
   <item>
-    <title>新数据揭示科学家究竟如何使用 AI</title>
+    <title>德国电信如何把对话变成连接</title>
+    <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+    <guid isPermaLink="false">openai.com/business/customer-stories/deutsche-telekom-iaw-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>看大厂如何把对话式 AI 落到客服与运营，是评估企业级落地路径的样本。（官方 · OpenAI · 原题 How Deutsche Telekom turns conversation into connection）</description>
+  </item>
+  <item>
+    <title>动态怪异机器编程</title>
+    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+    <guid isPermaLink="false">openai.com/index/dynamic-weird-machine-programming-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>OpenAI 谈非常规编程范式，对理解模型行为边界与安全研究有启发。（官方 · OpenAI · 原题 Dynamic Weird Machine Programming）</description>
+  </item>
+  <item>
+    <title>判断力泡沫</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="false">openai.com/index/the-judgement-bubble-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>讨论 AI 时代判断力被高估的风险，适合反思人机分工与决策质量。（官方 · OpenAI · 原题 The judgement bubble）</description>
+  </item>
+  <item>
+    <title>Lyria 4：音乐生成走向共同制作</title>
+    <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
+    <guid isPermaLink="false">deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>音乐生成从一次性出片转向协作生产，关注创作者工具链的人值得读。（官方 · DeepMind · 原题 Lyria 4: Evolving music generation into co-production）</description>
+  </item>
+  <item>
+    <title>Google Flow 迎来更实用的创意代理</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>创意代理能力升级，直接影响视频与素材生产的工作流效率。（官方 · Google AI · 原题 A more helpful creative agent in Google Flow）</description>
+  </item>
+  <item>
+    <title>Gemini 4 如何帮助科学家加速研究</title>
+    <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/</link>
+    <guid isPermaLink="false">deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>看前沿模型在科研场景的真实用法，判断其能否进入专业工作流。（官方 · DeepMind · 原题 How Gemini 4 is helping scientists accelerate their research）</description>
+  </item>
+  <item>
+    <title>Gemini 4 如何帮助科学家加速研究</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>同一主题的官方解读，补充科研场景中模型能力与限制的细节。（官方 · Google AI · 原题 How Gemini 4 is helping scientists accelerate their research）</description>
+  </item>
+  <item>
+    <title>新数据显示科学家究竟怎么用 AI</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/</link>
     <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>基于真实使用数据，看清科研场景中 AI 的实际渗透与边界。（官方 · Google AI · 原题 How scientists really use AI, according to new data）</description>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>用数据而非案例说话，是判断科研 AI 真实渗透率的一手参考。（官方 · Google AI · 原题 How scientists really use AI, according to new data）</description>
   </item>
   <item>
-    <title>从 6000 万次 AI 交互中得到的三个发现</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>大规模交互数据揭示用户真实行为，比调研问卷更可信。（官方 · Google AI · 原题 3 things we learned from 60 million AI interactions）</description>
-  </item>
-  <item>
-    <title>Meesho 如何用 AI 清理低风险 PR</title>
-    <link>https://openai.com/business/customer-stories/meesho-code-review-codex</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/meesho-code-review-codex-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>工程团队自动化代码评审的落地样本，可直接借鉴流程设计。（官方 · OpenAI · 原题 How Meesho lets AI clear low-risk pull requests）</description>
-  </item>
-  <item>
-    <title>AI 采用在加速，企业间差距也在拉大</title>
-    <link>https://openai.com/index/enterprise-ai-in-2027</link>
-    <guid isPermaLink="false">openai.com/index/enterprise-ai-in-2027-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>判断竞争格局的关键信号：落后者的追赶窗口正在收窄。（官方 · OpenAI · 原题 AI use is accelerating. So is the gap between companies.）</description>
-  </item>
-  <item>
-    <title>Ash 用 8GB Jetson 驱动真实机械臂</title>
-    <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
-    <guid isPermaLink="false">huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>仿真学技能、边缘端部署，低成本机器人落地的可行路径。（博客 · Hugging Face · 原题 Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation）</description>
-  </item>
-  <item>
-    <title>构建稳健且领域自适应的表格基础模型</title>
-    <link>https://huggingface.co/blog/ibm-research/rad-tfm</link>
-    <guid isPermaLink="false">huggingface.co/blog/ibm-research/rad-tfm-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>表格数据仍是企业主战场，该方向决定基础模型能否通用。（博客 · Hugging Face · 原题 Building Robust and Domain-Adapted Tabular Foundation Models）</description>
-  </item>
-  <item>
-    <title>OpenAI 与 NORAD 再续圣诞追踪传统</title>
-    <link>https://openai.com/index/norad-tracks-santa-2026</link>
-    <guid isPermaLink="false">openai.com/index/norad-tracks-santa-2026-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>品牌与公共服务的结合案例，看 AI 如何进入大众文化场景。（官方 · OpenAI · 原题 OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”）</description>
-  </item>
-  <item>
-    <title>Gemini Agent 引发社区热议</title>
-    <link>https://gemini.google/overview/agent/</link>
-    <guid isPermaLink="false">gemini.google/overview/agent-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>Google 智能体产品的实际能力与边界，值得对照自家方案。（社区 · Hacker News · 原题 Gemini Agent）</description>
-  </item>
-  <item>
-    <title>Phonon 开源三款 12–22MB 语音合成模型</title>
-    <link>https://huggingface.co/blog/phonon-small</link>
-    <guid isPermaLink="false">huggingface.co/blog/phonon-small-2026-12-16</guid>
-    <pubDate>Tue, 15 Dec 2026 17:24:10 GMT</pubDate>
-    <description>极小体积 TTS 模型，适合端侧与低资源场景直接试用。（博客 · Hugging Face · 原题 Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB）</description>
+    <title>Gemini Decision 2：前沿决策模型</title>
+    <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/</link>
+    <guid isPermaLink="false">deepmind.google/blog/gemini-decision-2-a-frontier-decision-model-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 10:28:51 GMT</pubDate>
+    <description>决策专用模型值得关注，可能改变 Agent 在复杂任务中的规划方式。（官方 · DeepMind · 原题 Gemini Decision 2: A frontier decision model）</description>
   </item>
 </channel>
 </rss>
