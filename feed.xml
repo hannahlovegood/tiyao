@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 17 Dec 2026 03:46:11 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 02:59:16 GMT</lastBuildDate>
   <item>
-    <title>Decepticon：开源自主红队黑客 Agent</title>
+    <title>Decepticon：面向红队的自主黑客 Agent 开源</title>
     <link>https://github.com/BitterSecurity/Decepticon</link>
-    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>红队自动化从演示走向开源，安全团队可自建攻击面测试。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
+    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>红队自动化从脚本走向自主 Agent，安全从业者可评估其攻击链编排能力。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
   </item>
   <item>
-    <title>我不想要你那些 Claude 生成的垃圾</title>
-    <link>https://news.ycombinator.com/item?id=50927814</link>
-    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>社区对 AI 生成内容泛滥的反弹，提示产品与协作边界。（社区 · Hacker News · 原题 I don't want your goddamn Claude output）</description>
+    <title>claude-code-best-practice：从氛围编程到 Agent 工程</title>
+    <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+    <guid isPermaLink="false">github.com/shanraisshan/claude-code-best-practice-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>把 Claude Code 用法沉淀成工程规范，适合团队落地 Agent 编码流程。（开源 · GitHub · 原题 shanraisshan/claude-code-best-practice）</description>
   </item>
   <item>
-    <title>Gemini Live 1 与 Duplex 1：推进自然对话</title>
-    <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-    <guid isPermaLink="false">deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>语音交互是下一个入口，看 Google 如何定义实时对话标准。（官方 · DeepMind · 原题 Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1）</description>
+    <title>OpenAI 发布全球选举后报告</title>
+    <link>https://openai.com/index/global-post-election-report</link>
+    <guid isPermaLink="false">openai.com/index/global-post-election-report-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>了解大模型在选举信息生态中的实际影响与平台治理口径。（官方 · OpenAI · 原题 Global post-election report）</description>
   </item>
   <item>
-    <title>Gemini Titanium：推进前沿网络防御</title>
-    <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
-    <guid isPermaLink="false">deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>大模型进入攻防一线，安全从业者需关注能力与合规边界。（官方 · DeepMind · 原题 Advancing frontier cyber defense with Gemini Titanium）</description>
+    <title>OpenAI 开源 Plugins 仓库</title>
+    <link>https://github.com/openai/plugins</link>
+    <guid isPermaLink="false">github.com/openai/plugins-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>插件生态的官方参考实现，做 Agent 工具接入的值得对照。（开源 · GitHub · 原题 openai/plugins）</description>
   </item>
   <item>
-    <title>Gemini Titanium：前沿网络防御再进一步</title>
-    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>同一发布的多渠道信号，值得对照官方与社区解读差异。（官方 · Google AI + Hacker News · 原题 Advancing frontier cyber defense with Gemini Titanium）</description>
+    <title>Google 推出生物医学版 EmbeddingGemma</title>
+    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>生物医学检索与 RAG 有了专用嵌入模型，可替代通用模型试跑。（官方 · Google AI · 原题 Introducing EmbeddingGemma for Biomedicine）</description>
   </item>
   <item>
-    <title>hyperframes：开源 AI 视频编辑器</title>
-    <link>https://github.com/heygen-com/hyperframes</link>
-    <guid isPermaLink="false">github.com/heygen-com/hyperframes-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>视频生产工具开源化，创作者与 Agent 工作流可直接接入。（开源 · GitHub · 原题 heygen-com/hyperframes）</description>
+    <title>Google Finance 新版 iOS 应用上线</title>
+    <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
+    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/google-finance-ios-app-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>实时行情加即时洞察，看 AI 如何嵌入金融信息消费入口。（官方 · Google AI · 原题 Try the new Google Finance app on iOS for real-time market data and instant insights.）</description>
   </item>
   <item>
-    <title>Anthropic 联合 Arm 推进模型硬件标准</title>
-    <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
-    <guid isPermaLink="false">anthropic.com/news/model-hardware-standard-arm-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>模型与芯片协同标准化，影响推理成本与部署选型。（官方 · Anthropic · 原题 Advancing the Model Hardware Standard with Arm）</description>
+    <title>艺术家教会我们的创意工具课（2026）</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>一线创作者反馈，判断生成式工具在产品设计上的真实摩擦点。（官方 · Google AI · 原题 What artists taught us about creative tools in 2026）</description>
   </item>
   <item>
-    <title>德国电信如何把对话变成连接</title>
-    <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/deutsche-telekom-iaw-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>运营商级落地案例，看语音 AI 的真实规模与商业路径。（官方 · OpenAI · 原题 How Deutsche Telekom turns conversation into connection）</description>
+    <title>微调 NVIDIA Nemotron 3.5 Decision 做 Agent 交接</title>
+    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
+    <guid isPermaLink="false">huggingface.co/blog/nvidia/nemotron-decide-handoff-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>多 Agent 交接的微调实操，含数据构造与效果评估路径。（博客 · Hugging Face · 原题 Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents）</description>
   </item>
   <item>
-    <title>Brex 用 Daybreak 加速安全审查</title>
-    <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
-    <guid isPermaLink="false">openai.com/business/customer-stories/brex-daybreak-security-reviews-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>安全审查是 AI 落地的高价值场景，可参考其流程改造。（官方 · OpenAI · 原题 How Brex is testing Daybreak to speed up security reviews）</description>
+    <title>vLLM 为 Molmo 3 加入分割与无文本指代</title>
+    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+    <guid isPermaLink="false">huggingface.co/blog/allenai/molmo3-vllm-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>视觉定位能力进推理框架，多模态 Agent 的部署成本有望下降。（博客 · Hugging Face · 原题 Adding segmentation and text-free pointing to vLLM for Molmo 3）</description>
   </item>
   <item>
-    <title>Hugging Face Memo 系列</title>
-    <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
-    <guid isPermaLink="false">huggingface.co/blog/huggingface/hugging-face-memo-series-security-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 03:46:11 GMT</pubDate>
-    <description>开源社区的新模型线，值得关注其定位与可复现性。（博客 · Hugging Face · 原题 Hugging Face Memo Series）</description>
+    <title>Granite Switch 4.1.2：用路由增强前沿模型</title>
+    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+    <guid isPermaLink="false">huggingface.co/blog/ibm-granite/granite-switch-4-1-2-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
+    <description>模型路由方案更新，关注成本与效果平衡的团队可直接借鉴。（博客 · Hugging Face · 原题 Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch）</description>
   </item>
 </channel>
 </rss>
