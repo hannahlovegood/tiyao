@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 18 Dec 2026 02:59:16 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:55:57 GMT</lastBuildDate>
   <item>
-    <title>Decepticon：面向红队的自主黑客 Agent 开源</title>
-    <link>https://github.com/BitterSecurity/Decepticon</link>
-    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>红队自动化从脚本走向自主 Agent，安全从业者可评估其攻击链编排能力。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
-  </item>
-  <item>
-    <title>claude-code-best-practice：从氛围编程到 Agent 工程</title>
+    <title>Claude Code 最佳实践：从 vibe coding 到 agentic engineering</title>
     <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-    <guid isPermaLink="false">github.com/shanraisshan/claude-code-best-practice-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>把 Claude Code 用法沉淀成工程规范，适合团队落地 Agent 编码流程。（开源 · GitHub · 原题 shanraisshan/claude-code-best-practice）</description>
-  </item>
-  <item>
-    <title>OpenAI 发布全球选举后报告</title>
-    <link>https://openai.com/index/global-post-election-report</link>
-    <guid isPermaLink="false">openai.com/index/global-post-election-report-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>了解大模型在选举信息生态中的实际影响与平台治理口径。（官方 · OpenAI · 原题 Global post-election report）</description>
+    <guid isPermaLink="false">github.com/shanraisshan/claude-code-best-practice-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>一线工程化经验，帮你把 Claude Code 从玩具变成可复用工作流。（开源 · GitHub · 原题 shanraisshan/claude-code-best-practice）</description>
   </item>
   <item>
     <title>OpenAI 开源 Plugins 仓库</title>
     <link>https://github.com/openai/plugins</link>
-    <guid isPermaLink="false">github.com/openai/plugins-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>插件生态的官方参考实现，做 Agent 工具接入的值得对照。（开源 · GitHub · 原题 openai/plugins）</description>
+    <guid isPermaLink="false">github.com/openai/plugins-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>官方插件机制落地，值得关注生态接口与第三方扩展的走向。（开源 · GitHub · 原题 openai/plugins）</description>
   </item>
   <item>
-    <title>Google 推出生物医学版 EmbeddingGemma</title>
-    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>生物医学检索与 RAG 有了专用嵌入模型，可替代通用模型试跑。（官方 · Google AI · 原题 Introducing EmbeddingGemma for Biomedicine）</description>
+    <title>Gemini Helium：社区热议的新动向</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>HN 讨论热度高，可快速判断 Gemini 生态是否有实质变化。（社区 · Hacker News · 原题 Gemini Helium）</description>
   </item>
   <item>
-    <title>Google Finance 新版 iOS 应用上线</title>
-    <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
-    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/google-finance-ios-app-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>实时行情加即时洞察，看 AI 如何嵌入金融信息消费入口。（官方 · Google AI · 原题 Try the new Google Finance app on iOS for real-time market data and instant insights.）</description>
+    <title>OpenAI：如何度量人类对 agent 科研的监督</title>
+    <link>https://openai.com/index/human-oversight-of-ai-research</link>
+    <guid isPermaLink="false">openai.com/index/human-oversight-of-ai-research-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>给出可操作的监督度量框架，做 agent 产品与治理的直接参考。（官方 · OpenAI · 原题 Staying in the loop: Measuring human oversight of agent-mediated AI research）</description>
   </item>
   <item>
-    <title>艺术家教会我们的创意工具课（2026）</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>一线创作者反馈，判断生成式工具在产品设计上的真实摩擦点。（官方 · Google AI · 原题 What artists taught us about creative tools in 2026）</description>
+    <title>Google 2026 年度回顾：agentic 时代的研究突破</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>一份路线图式盘点，看清 Google 押注 agent 的技术重心。（官方 · Google AI · 原题 Google’s 2026 year in review: Research breakthroughs for the agentic era）</description>
   </item>
   <item>
-    <title>微调 NVIDIA Nemotron 3.5 Decision 做 Agent 交接</title>
-    <link>https://huggingface.co/blog/nvidia/nemotron-decide-handoff</link>
-    <guid isPermaLink="false">huggingface.co/blog/nvidia/nemotron-decide-handoff-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>多 Agent 交接的微调实操，含数据构造与效果评估路径。（博客 · Hugging Face · 原题 Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents）</description>
+    <title>ChatGPT 的 Intelligent UI 是怎么做出来的</title>
+    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+    <guid isPermaLink="false">openai.com/index/how-we-built-intelligent-ui-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>拆解界面如何随意图动态生成，对 AI 产品交互设计有直接启发。（官方 · OpenAI + Hacker News · 原题 How we built Intelligent UI in ChatGPT）</description>
   </item>
   <item>
-    <title>vLLM 为 Molmo 3 加入分割与无文本指代</title>
-    <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-    <guid isPermaLink="false">huggingface.co/blog/allenai/molmo3-vllm-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>视觉定位能力进推理框架，多模态 Agent 的部署成本有望下降。（博客 · Hugging Face · 原题 Adding segmentation and text-free pointing to vLLM for Molmo 3）</description>
+    <title>OpenAI 发布 GPT-Live-1.2，支持全双工视频</title>
+    <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+    <guid isPermaLink="false">openai.com/index/introducing-gpt-live-1-2-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>全双工视频是实时多模态的关键一步，影响语音与视频 agent 形态。（官方 · OpenAI + Hacker News · 原题 Introducing GPT-Live-1.2 with full-duplex video）</description>
   </item>
   <item>
-    <title>Granite Switch 4.1.2：用路由增强前沿模型</title>
-    <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-    <guid isPermaLink="false">huggingface.co/blog/ibm-granite/granite-switch-4-1-2-2026-12-18</guid>
-    <pubDate>Fri, 18 Dec 2026 02:59:16 GMT</pubDate>
-    <description>模型路由方案更新，关注成本与效果平衡的团队可直接借鉴。（博客 · Hugging Face · 原题 Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch）</description>
+    <title>Anthropic 扩大 AI 研究安全防护范围</title>
+    <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+    <guid isPermaLink="false">anthropic.com/news/expanding-safeguards-ai-research-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>头部厂商收紧研究类能力边界，做安全与合规的需对照自查。（官方 · Anthropic + Hacker News + Lobste.rs · 原题 Expanding our safeguards on AI research）</description>
+  </item>
+  <item>
+    <title>Anthropic 的 Rattle 语言引发讨论</title>
+    <link>https://github.com/anthropics/rattle</link>
+    <guid isPermaLink="false">github.com/anthropics/rattle-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>新语言/工具链的早期信号，值得判断是否进入你的技术栈。（社区 · Hacker News · 原题 Anthropic's Rattle Language）</description>
+  </item>
+  <item>
+    <title>用 NVIDIA Nemotron 3.5 做阿拉伯语 ASR：提示语言为何关键</title>
+    <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+    <guid isPermaLink="false">huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 02:55:57 GMT</pubDate>
+    <description>实证提示语言对多语种识别的影响，做非英语 ASR 可直接借鉴。（博客 · Hugging Face · 原题 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters）</description>
   </item>
 </channel>
 </rss>
