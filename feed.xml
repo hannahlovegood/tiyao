@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 20 Dec 2026 02:41:13 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 02:56:50 GMT</lastBuildDate>
   <item>
     <title>Cinetic：用代码生成电影级发布片，由编码 Agent 执导</title>
     <link>https://github.com/Leonxlnx/cinetic</link>
-    <guid isPermaLink="false">github.com/Leonxlnx/cinetic-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>把动效设计交给 Agent 生成，值得关注代码驱动视频的生产方式。（开源 · GitHub · 原题 Leonxlnx/cinetic）</description>
+    <guid isPermaLink="false">github.com/Leonxlnx/cinetic-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>把动效设计交给 Agent 生成，值得关注自动化创意工作流的边界。（开源 · GitHub · 原题 Leonxlnx/cinetic）</description>
   </item>
   <item>
-    <title>Anthropic 正成为科学自由的最大威胁之一</title>
-    <link>https://twitter.com/mark_k/status/2134189805395120497</link>
-    <guid isPermaLink="false">twitter.com/mark_k/status/2134189805395120497-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>争议直指 AI 实验室对科研的准入控制，从业者需了解其边界。（社区 · Hacker News · 原题 Anthropic is becoming one of the greatest threats to scientific freedom）</description>
+    <title>这是鸽子吗？（×300）</title>
+    <link>https://johnlian.net/posts/wingdex/</link>
+    <guid isPermaLink="false">johnlian.net/posts/wingdex-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>社区热帖，标题戏谑，需点开确认它究竟在讨论什么。（社区 · Lobste.rs · 原题 Is this a pigeon? (×300)）</description>
   </item>
   <item>
-    <title>AlphaFold 究竟是什么？</title>
-    <link>https://blog.cappnc.org/blog/alphafold-part-two/</link>
-    <guid isPermaLink="false">blog.cappnc.org/blog/alphafold-part-two-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>回看蛋白质预测的来龙去脉，理解 AI 科学突破的真实分量。（社区 · Lobste.rs · 原题 What Was AlphaFold?）</description>
-  </item>
-  <item>
-    <title>保持人在环中：度量 Agent 主导 AI 研究的人类监督</title>
+    <title>OpenAI：如何度量人类对 Agent 科研的监督</title>
     <link>https://openai.com/index/human-oversight-of-ai-research</link>
-    <guid isPermaLink="false">openai.com/index/human-oversight-of-ai-research-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>给出可量化的人类监督指标，对 Agent 研究流程设计有直接参考。（官方 · OpenAI · 原题 Staying in the loop: Measuring human oversight of agent-mediated AI research）</description>
+    <guid isPermaLink="false">openai.com/index/human-oversight-of-ai-research-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>Agent 自主科研提速，监督机制与度量方法成为落地关键。（官方 · OpenAI · 原题 Staying in the loop: Measuring human oversight of agent-mediated AI research）</description>
   </item>
   <item>
     <title>Google 2026 年度回顾：Agent 时代的研究突破</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>一份年度技术盘点，快速看清 Google 在 Agent 方向的押注。（官方 · Google AI · 原题 Google’s 2026 year in review: Research breakthroughs for the agentic era）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>一份浓缩的路线图，看 Google 押注 Agent 的技术重心。（官方 · Google AI · 原题 Google’s 2026 year in review: Research breakthroughs for the agentic era）</description>
   </item>
   <item>
-    <title>我们如何打造 ChatGPT 的 Intelligent UI</title>
+    <title>OpenAI 如何打造 ChatGPT 的 Intelligent UI</title>
     <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-    <guid isPermaLink="false">openai.com/index/how-we-built-intelligent-ui-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>拆解对话式界面的工程实现，对产品与前端团队有借鉴价值。（官方 · OpenAI · 原题 How we built Intelligent UI in ChatGPT）</description>
+    <guid isPermaLink="false">openai.com/index/how-we-built-intelligent-ui-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>界面随任务动态生成，揭示产品层如何消化模型能力。（官方 · OpenAI · 原题 How we built Intelligent UI in ChatGPT）</description>
   </item>
   <item>
     <title>OpenAI 发布 GPT-Live-1.2，支持全双工视频</title>
     <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-    <guid isPermaLink="false">openai.com/index/introducing-gpt-live-1-2-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>全双工视频意味着实时多模态交互升级，值得评估其应用场景。（官方 · OpenAI · 原题 Introducing GPT-Live-1.2 with full-duplex video）</description>
+    <guid isPermaLink="false">openai.com/index/introducing-gpt-live-1-2-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>全双工视频意味着实时多模态交互再进一步，值得评估。（官方 · OpenAI · 原题 Introducing GPT-Live-1.2 with full-duplex video）</description>
   </item>
   <item>
-    <title>Anthropic 扩大 AI 研究安全防护措施</title>
-    <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-    <guid isPermaLink="false">anthropic.com/news/expanding-safeguards-ai-research-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>了解头部实验室如何设限，预判研究类 API 的合规与可用性。（官方 · Anthropic · 原题 Expanding our safeguards on AI research）</description>
+    <title>Gemini Helium</title>
+    <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>HN 热议条目，需确认是模型、工具还是传闻，再判断价值。（社区 · Hacker News · 原题 Gemini Helium）</description>
   </item>
   <item>
-    <title>用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示语言为何关键</title>
+    <title>agentic-awesome-skills：3800+ 可复用 Agent 技能库</title>
+    <link>https://github.com/sickn33/agentic-awesome-skills</link>
+    <guid isPermaLink="false">github.com/sickn33/agentic-awesome-skills-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>跨 Claude Code、Codex、Cursor 的技能目录，可直接取用。（开源 · GitHub · 原题 sickn33/agentic-awesome-skills）</description>
+  </item>
+  <item>
+    <title>用 NVIDIA Nemotron 3.5 做阿拉伯语 ASR：提示语言为何重要</title>
     <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-    <guid isPermaLink="false">huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>提示语言影响识别效果，为多语种 ASR 落地提供实证经验。（博客 · Hugging Face · 原题 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters）</description>
+    <guid isPermaLink="false">huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>提示语言影响识别质量，多语种 ASR 落地有实操参考。（博客 · Hugging Face · 原题 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters）</description>
   </item>
   <item>
-    <title>Google 推出面向生物医学的 EmbeddingGemma</title>
-    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 02:41:13 GMT</pubDate>
-    <description>生物医学专用嵌入模型，对检索与 RAG 应用是可直接试用的新选项。（官方 · Google AI · 原题 Introducing EmbeddingGemma for Biomedicine）</description>
+    <title>Simon Willison 发布 llm-openai-via-codex 0.1a1</title>
+    <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/18/llm-openai-via-codex-2026-12-21</guid>
+    <pubDate>Mon, 21 Dec 2026 02:56:50 GMT</pubDate>
+    <description>借 Codex 通道调用 OpenAI 模型，插件生态的实用小工具。（博客 · Simon Willison · 原题 llm-openai-via-codex 0.1a1）</description>
   </item>
 </channel>
 </rss>
