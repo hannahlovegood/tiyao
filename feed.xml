@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 22 Dec 2026 04:41:34 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 03:53:20 GMT</lastBuildDate>
   <item>
-    <title>Cinetic：用代码生成电影级发布短片与动效</title>
+    <title>NVIDIA 开源 NOCA：桌面、浏览器与终端通用电脑操作 Agent</title>
+    <link>https://github.com/NVIDIA/NOCA</link>
+    <guid isPermaLink="false">github.com/NVIDIA/NOCA-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>可隔离环境运行的 computer-use 开源实现，适合评估自建桌面自动化 Agent 的可行性。（开源 · GitHub · 原题 NVIDIA/NOCA）</description>
+  </item>
+  <item>
+    <title>OpenAI 推出金融服务版 ChatGPT，接入 GPT-6.3 Astra</title>
+    <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+    <guid isPermaLink="false">openai.com/index/chatgpt-financial-services-updates-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>金融是 Agent 落地最敏感场景，可看 OpenAI 如何做行业定制与合规边界。（官方 · OpenAI · 原题 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra）</description>
+  </item>
+  <item>
+    <title>HN 热议：你会在工作中停用 Claude 吗？</title>
+    <link>https://news.ycombinator.com/item?id=51010756</link>
+    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>一线开发者对成本、可靠性与锁定的真实抱怨，比官方发布更能反映采用阻力。（社区 · Hacker News · 原题 Ask HN: Are you going to stop using Claude at work?）</description>
+  </item>
+  <item>
+    <title>OpenAI 更新安全案例（safety cases）方法论</title>
+    <link>https://openai.com/index/openai-safety-cases-update</link>
+    <guid isPermaLink="false">openai.com/index/openai-safety-cases-update-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>安全案例正成为前沿模型发布的前置门槛，做合规与评测的需跟进这套框架。（官方 · OpenAI + Hacker News · 原题 An update on OpenAI’s approach to safety cases）</description>
+  </item>
+  <item>
+    <title>DeepMind 为 AI Agent 引入实时安全监督</title>
+    <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+    <guid isPermaLink="false">deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>Agent 自主执行的风险控制是落地瓶颈，实时监督机制值得参考其设计思路。（官方 · DeepMind · 原题 Bringing real-time security oversight to AI agents）</description>
+  </item>
+  <item>
+    <title>编程语言理论视角下的 AI：一篇立场论文</title>
+    <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
+    <guid isPermaLink="false">irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>跳出工程直觉，看形式化方法如何界定 AI 生成代码的可验证性边界。（社区 · Lobste.rs · 原题 AI in programming languages theory: a position paper）</description>
+  </item>
+  <item>
+    <title>cinetic：用代码生成电影级发布片与动效，由编码 Agent 执导</title>
     <link>https://github.com/Leonxlnx/cinetic</link>
-    <guid isPermaLink="false">github.com/Leonxlnx/cinetic-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>动效由编码 Agent 直接产出，可评估其能否替代传统后期流程。（开源 · GitHub · 原题 Leonxlnx/cinetic）</description>
+    <guid isPermaLink="false">github.com/Leonxlnx/cinetic-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>展示 Agent 接管创意生产管线的具体形态，对营销与设计工具链有启发。（开源 · GitHub · 原题 Leonxlnx/cinetic）</description>
   </item>
   <item>
-    <title>OpenAI 发布 Voyager</title>
-    <link>https://openai.com/index/voyager</link>
-    <guid isPermaLink="false">openai.com/index/voyager-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>新产品的定位与能力边界，决定它是否值得纳入你的工具链。（官方 · OpenAI · 原题 Introducing OpenAI Voyager）</description>
+    <title>llm-anthropic 0.32 发布</title>
+    <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/22/llm-anthropic-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>Simon Willison 的插件更新，用 CLI 调 Claude 的从业者可关注新增能力与兼容性。（博客 · Simon Willison · 原题 llm-anthropic 0.32）</description>
   </item>
   <item>
-    <title>Google AI 年度 70 条实用提示词合集</title>
+    <title>OpenAI 在加拿大开设办公室</title>
+    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+    <guid isPermaLink="false">openai.com/index/opening-an-openai-office-in-canada-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>看前沿实验室的地域扩张与人才、政策布局，对跨境合作与招聘有信号意义。（官方 · OpenAI · 原题 Opening an OpenAI Office in Canada）</description>
+  </item>
+  <item>
+    <title>Google AI 精选 2026 年 70 条实用技巧与提示词</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>官方精选的提示词可直接复用，省去自行试错的时间。（官方 · Google AI · 原题 70 of our most helpful tips and prompts of 2026）</description>
-  </item>
-  <item>
-    <title>GPT-Ada 助物理学家攻克数十年难题</title>
-    <link>https://openai.com/index/gpt-ada-physics</link>
-    <guid isPermaLink="false">openai.com/index/gpt-ada-physics-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>看 AI 在硬科学中的真实产出，判断科研场景的落地深度。（官方 · OpenAI · 原题 GPT-Ada helps physicists make progress on decades-old problems）</description>
-  </item>
-  <item>
-    <title>OpenAI 谈下一代游戏开发</title>
-    <link>https://openai.com/index/next-generation-game-development</link>
-    <guid isPermaLink="false">openai.com/index/next-generation-game-development-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>官方对游戏生产链的判断，预示工具与工作流的下一步变化。（官方 · OpenAI · 原题 The next generation of game development）</description>
-  </item>
-  <item>
-    <title>Claude 5.6 Sonnet 与 Opus：前提是 Anthropic 让你用</title>
-    <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/21/claude-5-6-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>Simon Willison 的实测与限制吐槽，比官方公告更接近真实体验。（博客 · Simon Willison + Hacker News · 原题 Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you）</description>
-  </item>
-  <item>
-    <title>DFlash2 草稿模型让 LFM3 端侧提速至 4.5 倍</title>
-    <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-    <guid isPermaLink="false">huggingface.co/blog/LiquidAI/lfm3-dflash2-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>端侧推理加速的具体方案，直接影响手机与笔记本上的部署成本。（博客 · Hugging Face · 原题 Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters）</description>
-  </item>
-  <item>
-    <title>从提示到动作：Agent 在 Isaac Sim 与 Jetson 上控制 Microduck</title>
-    <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-    <guid isPermaLink="false">huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>机器人仿真到实机的完整链路示例，可作具身智能项目参考。（博客 · Hugging Face · 原题 From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano）</description>
-  </item>
-  <item>
-    <title>Anthropic 更新 Claude 的宪法</title>
-    <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-    <guid isPermaLink="false">anthropic.com/news/updating-claudes-constitution-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>对齐规则文本的改动，决定模型在敏感场景中的行为边界。（官方 · Anthropic · 原题 Updating Claude’s constitution）</description>
-  </item>
-  <item>
-    <title>Anthropic 试点给 AI 自我改进设速度上限</title>
-    <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-    <guid isPermaLink="false">anthropic.com/news/piloting-a-speed-limit-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 04:41:34 GMT</pubDate>
-    <description>首个自我改进限速实践，关乎能力失控风险与监管走向。（官方 · Anthropic + Lobste.rs · 原题 Piloting a speed limit on AI self-improvement）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 03:53:20 GMT</pubDate>
+    <description>官方提示词合集，可直接抄作业用于团队内部提效与培训素材。（官方 · Google AI · 原题 70 of our most helpful tips and prompts of 2026）</description>
   </item>
 </channel>
 </rss>
