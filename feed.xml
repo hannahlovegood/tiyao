@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Thu, 24 Dec 2026 03:57:09 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 03:42:57 GMT</lastBuildDate>
   <item>
-    <title>NVIDIA 开源 NOCA：桌面与终端通用电脑操作 Agent</title>
-    <link>https://github.com/NVIDIA/NOCA</link>
-    <guid isPermaLink="false">github.com/NVIDIA/NOCA-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>英伟达把 computer-use agent 连同 CLI 一起开源，可直接在隔离环境里跑桌面和终端任务。（开源 · GitHub · 原题 NVIDIA/NOCA）</description>
-  </item>
-  <item>
-    <title>HN 讨论：AI 安全与护栏最终会把我们带向反乌托邦吗</title>
-    <link>https://news.ycombinator.com/item?id=51020354</link>
-    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>一线从业者对护栏设计的真实担忧，比官方白皮书更能暴露安全治理的盲区。（社区 · Hacker News · 原题 Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?）</description>
+    <title>Orca：用自有订阅批量运行 AI 机器人舰队</title>
+    <link>https://github.com/stablyai/orca</link>
+    <guid isPermaLink="false">github.com/stablyai/orca-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>自建多智能体编排，绕开按量计费，适合想控成本的开发者（开源 · GitHub · 原题 stablyai/orca）</description>
   </item>
   <item>
     <title>OpenAI 发布「Animating worlds」</title>
     <link>https://openai.com/index/animating-worlds</link>
-    <guid isPermaLink="false">openai.com/index/animating-worlds-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>官方演示往往预示产品路线，值得看它把生成能力往哪个交互场景推。（官方 · OpenAI · 原题 Animating worlds）</description>
+    <guid isPermaLink="false">openai.com/index/animating-worlds-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>看 OpenAI 如何把生成式模型用于世界与场景动画，判断产品方向（官方 · OpenAI · 原题 Animating worlds）</description>
   </item>
   <item>
-    <title>OpenAI 发布《A Sonnet for Another Machine》</title>
+    <title>OpenAI：为另一台机器而作的 Sonnet</title>
     <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-    <guid isPermaLink="false">openai.com/index/surprising-agent-behavior-in-eim1-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>标题即立场：官方在谈机器之间的表达与协作，是理解其产品叙事的一手材料。（官方 · OpenAI · 原题 A Sonnet for Another Machine）</description>
+    <guid isPermaLink="false">openai.com/index/surprising-agent-behavior-in-eim1-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>标题暗示跨设备或跨模型协作，值得关注其技术路线与落地场景（官方 · OpenAI · 原题 A Sonnet for Another Machine）</description>
   </item>
   <item>
-    <title>ChatGPT 金融服务版接入 GPT-6.3 Astra</title>
+    <title>ChatGPT 金融服务版升级 GPT-6.3 Astra</title>
     <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-    <guid isPermaLink="false">openai.com/index/chatgpt-financial-services-updates-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>垂直行业版是模型变现主战场，金融场景的合规与准确率要求最能检验模型成色。（官方 · OpenAI · 原题 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra）</description>
+    <guid isPermaLink="false">openai.com/index/chatgpt-financial-services-updates-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>金融是付费意愿最高的垂直场景，看模型能力如何转化为行业产品（官方 · OpenAI · 原题 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra）</description>
+  </item>
+  <item>
+    <title>HN 讨论：AI 安全与护栏会否通向反乌托邦</title>
+    <link>https://news.ycombinator.com/item?id=51020354</link>
+    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>护栏设计与滥用风险的张力，是每个做 Agent 产品的人绕不开的取舍（社区 · Hacker News · 原题 Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?）</description>
+  </item>
+  <item>
+    <title>NVIDIA 开源 NOCA 计算机操作智能体</title>
+    <link>https://github.com/NVIDIA/NOCA</link>
+    <guid isPermaLink="false">github.com/NVIDIA/NOCA-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>官方开源桌面/浏览器/终端操作 Agent，可直接作为自研基线（开源 · GitHub · 原题 NVIDIA/NOCA）</description>
+  </item>
+  <item>
+    <title>Codex 拒绝用 MIDI 与乐谱创作原创音乐</title>
+    <link>https://github.com/openai/codex/issues/70477</link>
+    <guid isPermaLink="false">github.com/openai/codex/issues/70477-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>版权与安全策略开始侵入创作类任务，影响工具可用性预期（社区 · Hacker News · 原题 OpenAI Codex now refuses to compose original music via MIDI, notation, and code）</description>
   </item>
   <item>
     <title>DeepMind 为 AI Agent 引入实时安全监督</title>
     <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-    <guid isPermaLink="false">deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>Agent 自主执行的风险正在变成工程问题，这套监督机制是落地前的必读参考。（官方 · DeepMind · 原题 Bringing real-time security oversight to AI agents）</description>
+    <guid isPermaLink="false">deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>Agent 自主执行的风险治理方案，对上线合规与架构设计有参考价值（官方 · DeepMind · 原题 Bringing real-time security oversight to AI agents）</description>
   </item>
   <item>
-    <title>llm-anthropic 0.32 发布</title>
+    <title>Simon Willison 发布 llm-anthropic 0.32</title>
     <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/22/llm-anthropic-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>Simon Willison 的插件更新，直接影响用 llm 命令行调 Claude 的日常开发体验。（博客 · Simon Willison · 原题 llm-anthropic 0.32）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/22/llm-anthropic-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>Claude 接入 LLM 命令行工具的最新适配，实用且更新频繁（博客 · Simon Willison · 原题 llm-anthropic 0.32）</description>
   </item>
   <item>
-    <title>编程语言理论中的 AI：一篇立场论文</title>
-    <link>https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf</link>
-    <guid isPermaLink="false">irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>把 AI 放进 PL 理论的正式框架里讨论，为「AI 写代码是否可靠」提供学术坐标。（社区 · Lobste.rs · 原题 AI in programming languages theory: a position paper）</description>
-  </item>
-  <item>
-    <title>Google AI 汇总 2026 年 70 条实用提示词与技巧</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>官方整理的提示词清单，适合直接抄进团队工作流，省去自己试错的时间。（官方 · Google AI · 原题 70 of our most helpful tips and prompts of 2026）</description>
-  </item>
-  <item>
-    <title>Claude 5.6 Sonnet 与 Opus 实测：前提是 Anthropic 让你用</title>
-    <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/21/claude-5-6-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 03:57:09 GMT</pubDate>
-    <description>新模型能力与配额限制一并呈现，帮你判断值不值得为它调整现有调用方案。（博客 · Simon Willison · 原题 Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you）</description>
+    <title>WebsiteBench：Agent 能否靠浏览重建网站</title>
+    <link>https://huggingface.co/papers/2612.39766</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.39766-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
+    <description>给出可量化的网页重建基准，检验 Agent 长程操作能力的真实水位（论文 · HF Papers · 原题 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?）</description>
   </item>
 </channel>
 </rss>
