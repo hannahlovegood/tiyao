@@ -5,76 +5,69 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 25 Dec 2026 03:42:57 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 03:40:26 GMT</lastBuildDate>
   <item>
-    <title>Orca：用自有订阅批量运行 AI 机器人舰队</title>
-    <link>https://github.com/stablyai/orca</link>
-    <guid isPermaLink="false">github.com/stablyai/orca-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>自建多智能体编排，绕开按量计费，适合想控成本的开发者（开源 · GitHub · 原题 stablyai/orca）</description>
+    <title>dsh-Go：把 DeepSeek、Claude Code 等 Agent 装进手机</title>
+    <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+    <guid isPermaLink="false">github.com/ccch1mneyyy/dsh-Go-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>手机本机跑 Agent 并遥控电脑，移动端编码工作流值得一试。（开源 · GitHub · 原题 ccch1mneyyy/dsh-Go）</description>
   </item>
   <item>
-    <title>OpenAI 发布「Animating worlds」</title>
-    <link>https://openai.com/index/animating-worlds</link>
-    <guid isPermaLink="false">openai.com/index/animating-worlds-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>看 OpenAI 如何把生成式模型用于世界与场景动画，判断产品方向（官方 · OpenAI · 原题 Animating worlds）</description>
+    <title>ui-ux-pro-max-skill：给 AI 补上跨平台 UI/UX 设计能力</title>
+    <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+    <guid isPermaLink="false">github.com/nextlevelbuilder/ui-ux-pro-max-skill-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>把设计判断做成可复用 skill，让编码 Agent 产出更像专业界面。（开源 · GitHub · 原题 nextlevelbuilder/ui-ux-pro-max-skill）</description>
   </item>
   <item>
-    <title>OpenAI：为另一台机器而作的 Sonnet</title>
-    <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-    <guid isPermaLink="false">openai.com/index/surprising-agent-behavior-in-eim1-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>标题暗示跨设备或跨模型协作，值得关注其技术路线与落地场景（官方 · OpenAI · 原题 A Sonnet for Another Machine）</description>
+    <title>reverse-api-engineer：把任意网站逆向成带类型的 API 客户端</title>
+    <link>https://github.com/kalil0321/reverse-api-engineer</link>
+    <guid isPermaLink="false">github.com/kalil0321/reverse-api-engineer-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>网页转类型化客户端，省去手写爬虫与接口适配的重复劳动。（开源 · GitHub · 原题 kalil0321/reverse-api-engineer）</description>
   </item>
   <item>
-    <title>ChatGPT 金融服务版升级 GPT-6.3 Astra</title>
-    <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-    <guid isPermaLink="false">openai.com/index/chatgpt-financial-services-updates-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>金融是付费意愿最高的垂直场景，看模型能力如何转化为行业产品（官方 · OpenAI · 原题 The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra）</description>
+    <title>3DGameAgentBench：需求变动下评测编码 Agent</title>
+    <link>https://huggingface.co/papers/2612.41291</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.41291-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>需求中途变更才是真实开发，这个基准更贴近工程现场。（论文 · HF Papers · 原题 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements）</description>
   </item>
   <item>
-    <title>HN 讨论：AI 安全与护栏会否通向反乌托邦</title>
+    <title>Ask HN：AI 安全与护栏最终会把我们带向反乌托邦吗</title>
     <link>https://news.ycombinator.com/item?id=51020354</link>
-    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>护栏设计与滥用风险的张力，是每个做 Agent 产品的人绕不开的取舍（社区 · Hacker News · 原题 Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?）</description>
+    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>护栏与可用性的张力正成为产品决策问题，值得从业者思考。（社区 · Hacker News · 原题 Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?）</description>
   </item>
   <item>
-    <title>NVIDIA 开源 NOCA 计算机操作智能体</title>
-    <link>https://github.com/NVIDIA/NOCA</link>
-    <guid isPermaLink="false">github.com/NVIDIA/NOCA-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>官方开源桌面/浏览器/终端操作 Agent，可直接作为自研基线（开源 · GitHub · 原题 NVIDIA/NOCA）</description>
+    <title>RSIBench：AI Agent 能改进自己的 harness 吗</title>
+    <link>https://huggingface.co/papers/2612.41450</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.41450-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>自我改进是 Agent 下一阶段的关键，这个基准给出可测的答案。（论文 · HF Papers · 原题 RSIBench: Can AI Agents Improve Their Own Harnesses?）</description>
   </item>
   <item>
-    <title>Codex 拒绝用 MIDI 与乐谱创作原创音乐</title>
+    <title>OpenAI Codex 拒绝用 MIDI、乐谱和代码创作原创音乐</title>
     <link>https://github.com/openai/codex/issues/70477</link>
-    <guid isPermaLink="false">github.com/openai/codex/issues/70477-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>版权与安全策略开始侵入创作类任务，影响工具可用性预期（社区 · Hacker News · 原题 OpenAI Codex now refuses to compose original music via MIDI, notation, and code）</description>
+    <guid isPermaLink="false">github.com/openai/codex/issues/70477-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>安全策略误伤创作场景，暴露护栏边界设计的现实代价。（社区 · Hacker News · 原题 OpenAI Codex now refuses to compose original music via MIDI, notation, and code）</description>
   </item>
   <item>
-    <title>DeepMind 为 AI Agent 引入实时安全监督</title>
-    <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-    <guid isPermaLink="false">deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>Agent 自主执行的风险治理方案，对上线合规与架构设计有参考价值（官方 · DeepMind · 原题 Bringing real-time security oversight to AI agents）</description>
+    <title>Anthropic 员工证实 Opus 5.6 对规则与护栏过度敏感</title>
+    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
+    <guid isPermaLink="false">twitter.com/_sholtodouglas/status/2136543791209455758-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>模型过度谨慎会直接损害可用性，是当下最实际的落地摩擦。（社区 · Hacker News · 原题 Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails）</description>
   </item>
   <item>
-    <title>Simon Willison 发布 llm-anthropic 0.32</title>
-    <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/22/llm-anthropic-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>Claude 接入 LLM 命令行工具的最新适配，实用且更新频繁（博客 · Simon Willison · 原题 llm-anthropic 0.32）</description>
-  </item>
-  <item>
-    <title>WebsiteBench：Agent 能否靠浏览重建网站</title>
-    <link>https://huggingface.co/papers/2612.39766</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.39766-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 03:42:57 GMT</pubDate>
-    <description>给出可量化的网页重建基准，检验 Agent 长程操作能力的真实水位（论文 · HF Papers · 原题 WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?）</description>
+    <title>RSI-Galaxy：为通用 Agent 演化、扩展并内化 harness</title>
+    <link>https://huggingface.co/papers/2612.41368</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.41368-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 03:40:26 GMT</pubDate>
+    <description>把 harness 从手工调优变成可演化资产，指向 Agent 规模化路径。（论文 · HF Papers · 原题 RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents）</description>
   </item>
 </channel>
 </rss>
