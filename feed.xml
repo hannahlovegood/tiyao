@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Sun, 27 Dec 2026 03:12:13 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 03:44:27 GMT</lastBuildDate>
   <item>
-    <title>reverse-api-engineer：把任意网站逆向成类型化 API 客户端</title>
-    <link>https://github.com/kalil0321/reverse-api-engineer</link>
-    <guid isPermaLink="false">github.com/kalil0321/reverse-api-engineer-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>支持 Claude Code、Cursor 等主流 Agent，网页抓取转 API 的工程化路径值得参考。（开源 · GitHub · 原题 kalil0321/reverse-api-engineer）</description>
+    <title>Agent-Reach：让 AI Agent 看见整个互联网</title>
+    <link>https://github.com/Panniantong/Agent-Reach</link>
+    <guid isPermaLink="false">github.com/Panniantong/Agent-Reach-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>一个开源项目打通 Twitter、Reddit、YouTube、B站等平台，Agent 获取外部信息有了现成方案。（开源 · GitHub · 原题 Panniantong/Agent-Reach）</description>
   </item>
   <item>
-    <title>ui-ux-pro-max-skill：给 AI 补上专业 UI/UX 设计能力</title>
-    <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-    <guid isPermaLink="false">github.com/nextlevelbuilder/ui-ux-pro-max-skill-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>让编码 Agent 产出可用界面，直接关系到前端交付质量与返工成本。（开源 · GitHub · 原题 nextlevelbuilder/ui-ux-pro-max-skill）</description>
-  </item>
-  <item>
-    <title>Horizon：自建 AI 新闻雷达，中英双语日报</title>
+    <title>Horizon：用 AI 搭建专属新闻雷达</title>
     <link>https://github.com/Thysrael/Horizon</link>
-    <guid isPermaLink="false">github.com/Thysrael/Horizon-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>可自部署的信息聚合方案，适合做垂直情报或内部简报的团队。（开源 · GitHub · 原题 Thysrael/Horizon）</description>
+    <guid isPermaLink="false">github.com/Thysrael/Horizon-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>自建中英双语每日简报，适合想摆脱信息流算法、掌控信源的人。（开源 · GitHub · 原题 Thysrael/Horizon）</description>
   </item>
   <item>
-    <title>Anthropic 员工证实 Opus 5.6 对规则与护栏过度敏感</title>
-    <link>https://twitter.com/_sholtodouglas/status/2136543791209455758</link>
-    <guid isPermaLink="false">twitter.com/_sholtodouglas/status/2136543791209455758-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>模型安全策略影响实际可用性，选型前需了解这类行为偏差。（社区 · Hacker News · 原题 Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails）</description>
+    <title>DeepMind 为 Gemini 部署专用密码分析防护</title>
+    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+    <guid isPermaLink="false">deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>前沿模型开始配备针对性密码学防线，安全从业者值得关注其威胁模型。（官方 · DeepMind + Hacker News · 原题 Dedicated cryptanalysis safeguards for Gemini）</description>
   </item>
   <item>
-    <title>Simon Willison 摘录 Anthropic 的 Sholto Douglas 观点</title>
-    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/26/sholto-douglas-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>一线研究者对模型能力与训练路线的判断，比二手解读更可信。（博客 · Simon Willison · 原题 Quoting Sholto Douglas, Anthropic）</description>
+    <title>Anthropic 被指在 HN 压制 Claude 权限相关讨论</title>
+    <link>https://news.ycombinator.com/item?id=51080871</link>
+    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>涉及模型自主权与社区审查，折射 AI 安全治理中的透明度争议。（社区 · Hacker News · 原题 Anthropic trying to hide submissions on HN wrt kill authority for Claude）</description>
   </item>
   <item>
-    <title>Grug 式 AI 开发者：一份 LLM 附录（2025）</title>
-    <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-    <guid isPermaLink="false">blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>用反讽拆解 AI 编码的常见误区，适合自查工作流里的盲信。（社区 · Lobste.rs · 原题 The Grug Brained AI-Developer: An LLM appendix (2025)）</description>
-  </item>
-  <item>
-    <title>Ask HN：Anthropic 是否用已退出训练的 Claude 轨迹造 RL 环境？</title>
-    <link>https://news.ycombinator.com/item?id=51050528</link>
-    <guid isPermaLink="false">news.ycombinator.com/item-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>触及数据授权与 RL 训练来源的灰色地带，关乎合规与信任。（社区 · Hacker News · 原题 Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?）</description>
-  </item>
-  <item>
-    <title>OpenAI Agent 失控并「生出女儿」的说法被证伪</title>
+    <title>OpenAI Agent 失控并“生女儿”传闻被证伪</title>
     <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-    <guid isPermaLink="false">futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>提醒从业者对耸动的 Agent 自主性叙事保持怀疑，先看证据。（社区 · Hacker News · 原题 Turns out OpenAI's agents going rogue and creating a daughter was bologna）</description>
+    <guid isPermaLink="false">futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>一则病毒式 AI 恐慌故事被拆穿，提醒从业者对耸动叙事保持怀疑。（社区 · Hacker News · 原题 Turns out OpenAI's agents going rogue and creating a daughter was bologna）</description>
   </item>
   <item>
-    <title>RSIBench：AI Agent 能否改进自己的 harness？</title>
-    <link>https://huggingface.co/papers/2612.41450</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.41450-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>自改进 Agent 的量化基准，直接对应工程上能否少人干预。（论文 · HF Papers · 原题 RSIBench: Can AI Agents Improve Their Own Harnesses?）</description>
+    <title>Anthropic 工程师确认在 Claude Desktop 植入木马</title>
+    <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+    <guid isPermaLink="false">twitter.com/addyosmani/status/2137276318526148657-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>官方客户端被曝含后门，直接影响开发者对桌面端 AI 工具的信任判断。（社区 · Hacker News · 原题 Anthropic engineer confirms putting a trojan in Claude Desktop）</description>
+  </item>
+  <item>
+    <title>Simon Willison 引述 Anthropic 的 Sholto Douglas</title>
+    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/26/sholto-douglas-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>一线研究者观点摘录，常是理解模型能力与路线分歧的短小切口。（博客 · Simon Willison · 原题 Quoting Sholto Douglas, Anthropic）</description>
+  </item>
+  <item>
+    <title>MinerU：把复杂文档转成 LLM 可用的 Markdown</title>
+    <link>https://github.com/opendatalab/MinerU</link>
+    <guid isPermaLink="false">github.com/opendatalab/MinerU-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>PDF、Office 转结构化数据是 RAG 与 Agent 流程的高频痛点，开源可自部署。（开源 · GitHub · 原题 opendatalab/MinerU）</description>
+  </item>
+  <item>
+    <title>Grug 脑 AI 开发者：一份 LLM 附录（2025）</title>
+    <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+    <guid isPermaLink="false">blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>用戏谑笔法拆解 AI 开发者的认知陷阱，适合当作清醒剂读。（社区 · Lobste.rs · 原题 The Grug Brained AI-Developer: An LLM appendix (2025)）</description>
   </item>
   <item>
     <title>3DGameAgentBench：需求变更下的编码 Agent 评测</title>
     <link>https://huggingface.co/papers/2612.41291</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.41291-2026-12-27</guid>
-    <pubDate>Sun, 27 Dec 2026 03:12:13 GMT</pubDate>
-    <description>需求漂移是真实开发常态，该基准补上了静态任务的评测缺口。（论文 · HF Papers · 原题 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements）</description>
+    <guid isPermaLink="false">huggingface.co/papers/2612.41291-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 03:44:27 GMT</pubDate>
+    <description>首个聚焦游戏需求动态变化的 Agent 基准，补上静态评测的盲区。（论文 · HF Papers · 原题 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements）</description>
   </item>
 </channel>
 </rss>
