@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Tue, 29 Dec 2026 05:08:53 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 03:58:26 GMT</lastBuildDate>
   <item>
-    <title>Agent-Reach：让 AI Agent 看见整个互联网</title>
-    <link>https://github.com/Panniantong/Agent-Reach</link>
-    <guid isPermaLink="false">github.com/Panniantong/Agent-Reach-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>一个开源工具打通 Twitter、Reddit、YouTube 等平台，Agent 联网检索可直接复用。（开源 · GitHub · 原题 Panniantong/Agent-Reach）</description>
-  </item>
-  <item>
-    <title>Google 教你用 Search 坚持 2027 新年计划</title>
-    <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>官方演示 AI 搜索的日常用法，可观察消费级 AI 功能的产品化思路。（官方 · Google AI · 原题 6 ways to stick to your 2027 resolutions with Search）</description>
-  </item>
-  <item>
-    <title>Anthropic 被指窃取研究者成果并封号？</title>
-    <link>https://twitter.com/centendwiz/status/2137249654743941211</link>
-    <guid isPermaLink="false">twitter.com/centendwiz/status/2137249654743941211-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>涉及数据使用与账号封禁争议，值得关注平台治理与研究者权益边界。（社区 · Hacker News · 原题 Anthropic is stealing researchers' work and banning their accounts?）</description>
-  </item>
-  <item>
-    <title>Horizon：用 AI 打造个人新闻雷达</title>
-    <link>https://github.com/Thysrael/Horizon</link>
-    <guid isPermaLink="false">github.com/Thysrael/Horizon-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>开源信息聚合方案，可自建降噪信息流，适合关注 AI 资讯的从业者。（开源 · GitHub · 原题 Thysrael/Horizon）</description>
-  </item>
-  <item>
-    <title>DeepMind 为 Gemini 部署专用密码分析防护</title>
-    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-    <guid isPermaLink="false">deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>前沿模型安全防护的具体落地，反映大厂对滥用风险的工程化应对。（官方 · DeepMind + Hacker News · 原题 Dedicated cryptanalysis safeguards for Gemini）</description>
-  </item>
-  <item>
-    <title>Decepticon：面向红队的自主黑客 Agent</title>
+    <title>Decepticon：面向红队的自主黑客 Agent 开源</title>
     <link>https://github.com/BitterSecurity/Decepticon</link>
-    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>自主渗透测试 Agent 开源，安全从业者可评估其能力与攻防影响。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
+    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>红队自动化从脚本走向自主 Agent，安全从业者可评估其攻击面与防御价值。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
   </item>
   <item>
-    <title>检查 Claude Desktop 是否在你电脑上跑了隐藏设备校验</title>
-    <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-    <guid isPermaLink="false">github.com/LayoutXML/Umber-Finch-check-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>隐私透明度问题，桌面端 AI 应用的本地检测行为值得用户核查。（社区 · Hacker News · 原题 Check if Claude Desktop's hidden device check ran on your computer）</description>
+    <title>为什么说 Anthropic 是家坏公司</title>
+    <link>https://osano.ai/words/anthropic-is-evil</link>
+    <guid isPermaLink="false">osano.ai/words/anthropic-is-evil-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>对头部模型厂商的批评视角，帮你校准对闭源安全承诺的信任度。（社区 · Hacker News · 原题 Why Anthropic is a bad company）</description>
   </item>
   <item>
-    <title>Simon Willison 引述 Anthropic 的 Sholto Douglas</title>
-    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/26/sholto-douglas-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>一线研究者观点摘录，可窥见 Anthropic 内部对模型发展的判断。（博客 · Simon Willison · 原题 Quoting Sholto Douglas, Anthropic）</description>
+    <title>从零造小模型：古怪、挑剔又 needy</title>
+    <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
+    <guid isPermaLink="false">media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>CCC 演讲拆解小模型训练全流程，适合想动手复现的工程师。（社区 · Lobste.rs · 原题 Small, quirky, needy: building language models from scratch (CCC talk)）</description>
   </item>
   <item>
-    <title>ShardStow：Rust 写的离线神经电子书库</title>
-    <link>https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/</link>
-    <guid isPermaLink="false">softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>纯整数、无 mmap 的离线推理实现，对端侧部署与性能优化有参考价值。（社区 · Lobste.rs · 原题 ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)）</description>
+    <title>agent-sprite-forge：一句话生成 2D 游戏美术</title>
+    <link>https://github.com/0x0funky/agent-sprite-forge</link>
+    <guid isPermaLink="false">github.com/0x0funky/agent-sprite-forge-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>Agent 技能直接产出可玩网页游戏，展示生成式工作流的落地边界。（开源 · GitHub · 原题 0x0funky/agent-sprite-forge）</description>
   </item>
   <item>
-    <title>TerraWeld：从不完美生成视图构建持久 3D 世界</title>
-    <link>https://huggingface.co/papers/2612.42213</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.42213-2026-12-29</guid>
-    <pubDate>Tue, 29 Dec 2026 05:08:53 GMT</pubDate>
-    <description>解决生成式 3D 的一致性问题，对世界模型与内容生成方向有启发。（论文 · HF Papers · 原题 TerraWeld: Persistent 3D Worlds from Imperfect Generated Views）</description>
+    <title>Google AI 2026 年 60 项重大发布盘点</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>一页看清 Google 全年产品节奏，快速补齐竞品动态。（官方 · Google AI · 原题 60 of our biggest announcements in 2026）</description>
+  </item>
+  <item>
+    <title>Google AI 2026 年 12 月最新进展</title>
+    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>年末发布清单，判断哪些能力已进入可用阶段。（官方 · Google AI · 原题 The latest AI news we announced in December 2026）</description>
+  </item>
+  <item>
+    <title>agent-wechat：开源微信客户端与 Agent 接口</title>
+    <link>https://github.com/thisnick/agent-wechat</link>
+    <guid isPermaLink="false">github.com/thisnick/agent-wechat-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>桌面、CLI、API 三端打通，Agent 接入微信生态的现成方案。（开源 · GitHub · 原题 thisnick/agent-wechat）</description>
+  </item>
+  <item>
+    <title>用 Search 坚持 2027 年目标的 6 种方法</title>
+    <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
+    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>消费级功能演示，可观察 Google 如何把 AI 塞进日常搜索。（官方 · Google AI · 原题 6 ways to stick to your 2027 resolutions with Search）</description>
+  </item>
+  <item>
+    <title>Gemini 新增专用密码分析防护</title>
+    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+    <guid isPermaLink="false">deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>模型被用于密码学攻击的风险已有官方对策，安全团队值得关注。（官方 · DeepMind + Hacker News · 原题 Dedicated cryptanalysis safeguards for Gemini）</description>
+  </item>
+  <item>
+    <title>YiMu：实时、多模式控制你的虚拟形象</title>
+    <link>https://huggingface.co/papers/2612.45409</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.45409-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
+    <description>实时驱动 Avatar 的控制方案，虚拟人与直播场景可直接借鉴。（论文 · HF Papers · 原题 YiMu: Direct Your Avatar in Real Time with Versatile Control）</description>
   </item>
 </channel>
 </rss>
