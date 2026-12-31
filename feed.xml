@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Wed, 30 Dec 2026 03:58:26 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:08:02 GMT</lastBuildDate>
   <item>
-    <title>Decepticon：面向红队的自主黑客 Agent 开源</title>
-    <link>https://github.com/BitterSecurity/Decepticon</link>
-    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>红队自动化从脚本走向自主 Agent，安全从业者可评估其攻击面与防御价值。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
-  </item>
-  <item>
-    <title>为什么说 Anthropic 是家坏公司</title>
-    <link>https://osano.ai/words/anthropic-is-evil</link>
-    <guid isPermaLink="false">osano.ai/words/anthropic-is-evil-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>对头部模型厂商的批评视角，帮你校准对闭源安全承诺的信任度。（社区 · Hacker News · 原题 Why Anthropic is a bad company）</description>
-  </item>
-  <item>
-    <title>从零造小模型：古怪、挑剔又 needy</title>
-    <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
-    <guid isPermaLink="false">media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>CCC 演讲拆解小模型训练全流程，适合想动手复现的工程师。（社区 · Lobste.rs · 原题 Small, quirky, needy: building language models from scratch (CCC talk)）</description>
-  </item>
-  <item>
-    <title>agent-sprite-forge：一句话生成 2D 游戏美术</title>
+    <title>agent-sprite-forge：把需求变成可玩的 2D 游戏美术</title>
     <link>https://github.com/0x0funky/agent-sprite-forge</link>
-    <guid isPermaLink="false">github.com/0x0funky/agent-sprite-forge-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>Agent 技能直接产出可玩网页游戏，展示生成式工作流的落地边界。（开源 · GitHub · 原题 0x0funky/agent-sprite-forge）</description>
+    <guid isPermaLink="false">github.com/0x0funky/agent-sprite-forge-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>开源 Agent 技能，从角色、动作到整款浏览器游戏，可直接参考其工作流。（开源 · GitHub · 原题 0x0funky/agent-sprite-forge）</description>
+  </item>
+  <item>
+    <title>SpaceX 用 Anthropic AI 训练 Grok</title>
+    <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
+    <guid isPermaLink="false">nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>头部客户如何混用模型，是评估供应商格局与数据流向的样本。（社区 · Hacker News · 原题 SpaceX used Anthropic AI to train Grok）</description>
+  </item>
+  <item>
+    <title>Decepticon：面向红队的自主黑客 Agent</title>
+    <link>https://github.com/BitterSecurity/Decepticon</link>
+    <guid isPermaLink="false">github.com/BitterSecurity/Decepticon-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>自主渗透 Agent 开源，安全团队可据此评估攻击面与防守优先级。（开源 · GitHub · 原题 BitterSecurity/Decepticon）</description>
   </item>
   <item>
     <title>Google AI 2026 年 60 项重大发布盘点</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>一页看清 Google 全年产品节奏，快速补齐竞品动态。（官方 · Google AI · 原题 60 of our biggest announcements in 2026）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>一页看清 Google 全年路线，适合校准竞品节奏与自身规划。（官方 · Google AI · 原题 60 of our biggest announcements in 2026）</description>
   </item>
   <item>
-    <title>Google AI 2026 年 12 月最新进展</title>
+    <title>Google AI 2026 年 12 月最新进展汇总</title>
     <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>年末发布清单，判断哪些能力已进入可用阶段。（官方 · Google AI · 原题 The latest AI news we announced in December 2026）</description>
+    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>年末集中发布，快速补齐最近一个月的模型与产品变动。（官方 · Google AI · 原题 The latest AI news we announced in December 2026）</description>
   </item>
   <item>
-    <title>agent-wechat：开源微信客户端与 Agent 接口</title>
-    <link>https://github.com/thisnick/agent-wechat</link>
-    <guid isPermaLink="false">github.com/thisnick/agent-wechat-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>桌面、CLI、API 三端打通，Agent 接入微信生态的现成方案。（开源 · GitHub · 原题 thisnick/agent-wechat）</description>
+    <title>从零构建小而怪、需求多的语言模型（CCC 演讲）</title>
+    <link>https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch</link>
+    <guid isPermaLink="false">media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>讲透小模型训练的真实取舍，比论文更贴近动手实现。（社区 · Lobste.rs · 原题 Small, quirky, needy: building language models from scratch (CCC talk)）</description>
   </item>
   <item>
     <title>用 Search 坚持 2027 年目标的 6 种方法</title>
     <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>消费级功能演示，可观察 Google 如何把 AI 塞进日常搜索。（官方 · Google AI · 原题 6 ways to stick to your 2027 resolutions with Search）</description>
+    <guid isPermaLink="false">blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>消费级 AI 功能落地的样例，可观察搜索产品的交互演进。（官方 · Google AI · 原题 6 ways to stick to your 2027 resolutions with Search）</description>
   </item>
   <item>
-    <title>Gemini 新增专用密码分析防护</title>
-    <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-    <guid isPermaLink="false">deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>模型被用于密码学攻击的风险已有官方对策，安全团队值得关注。（官方 · DeepMind + Hacker News · 原题 Dedicated cryptanalysis safeguards for Gemini）</description>
+    <title>PreciseGen：统一多模态模型中的精准图像生成与编辑</title>
+    <link>https://huggingface.co/papers/2612.47191</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.47191-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>直指生成与编辑的精度痛点，对图像产品链路的从业者有参考。（论文 · HF Papers · 原题 PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models）</description>
   </item>
   <item>
-    <title>YiMu：实时、多模式控制你的虚拟形象</title>
-    <link>https://huggingface.co/papers/2612.45409</link>
-    <guid isPermaLink="false">huggingface.co/papers/2612.45409-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 03:58:26 GMT</pubDate>
-    <description>实时驱动 Avatar 的控制方案，虚拟人与直播场景可直接借鉴。（论文 · HF Papers · 原题 YiMu: Direct Your Avatar in Real Time with Versatile Control）</description>
+    <title>nv-uefi-unlocker：UEFI 预驱动层解锁 NVIDIA GPU</title>
+    <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+    <guid isPermaLink="false">github.com/physicsdolphin/nv-uefi-unlocker-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>跨 Windows/Linux/Hackintosh 的硬件解锁，涉及底层算力与固件边界。（开源 · GitHub · 原题 physicsdolphin/nv-uefi-unlocker）</description>
+  </item>
+  <item>
+    <title>DesignX：面向推荐式视觉设计的编码与生成</title>
+    <link>https://huggingface.co/papers/2612.43775</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.43775-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 04:08:02 GMT</pubDate>
+    <description>把推荐与生成接进设计流程，对设计工具与电商场景有直接启发。（论文 · HF Papers · 原题 DesignX: Coding and Generation for Recommendation-Based Visual Design）</description>
   </item>
 </channel>
 </rss>
