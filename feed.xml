@@ -5,76 +5,76 @@
   <link>https://hannahlovegood.github.io/tiyao/</link>
   <description>每天替你把 AI 世界读一遍，只留提要。每日 Top 10，每条一句「为什么值得读」。</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 01 Jan 2027 04:25:45 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 03:55:20 GMT</lastBuildDate>
   <item>
     <title>nv-uefi-unlocker：UEFI 预驱动解锁 NVIDIA GPU</title>
     <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-    <guid isPermaLink="false">github.com/physicsdolphin/nv-uefi-unlocker-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>在系统启动前解锁 ReBAR 与 GPC/TPC，跨 Windows/Linux/Hackintosh 通用。（开源 · GitHub · 原题 physicsdolphin/nv-uefi-unlocker）</description>
+    <guid isPermaLink="false">github.com/physicsdolphin/nv-uefi-unlocker-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>绕过驱动层解锁 SS、ReBAR 与 GPC/TPC，硬件玩家与嵌入式开发者可关注。（开源 · GitHub · 原题 physicsdolphin/nv-uefi-unlocker）</description>
   </item>
   <item>
-    <title>FOSSY 2026：版权其实有害，LLM 未必都一样</title>
-    <link>https://www.youtube.com/watch?v=ec9bL6xDotI</link>
-    <guid isPermaLink="false">youtube.com/watch-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>Matthew Garrett 从开源合规视角重审版权与模型训练，值得法务与工程同读。（社区 · Lobste.rs · 原题 FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett）</description>
+    <title>Agent 不会幻觉，问题出在别处</title>
+    <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+    <guid isPermaLink="false">lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>重新界定幻觉概念，帮工程师定位 Agent 失败的真实根因。（社区 · Lobste.rs · 原题 Agents Don’t Hallucinate）</description>
   </item>
   <item>
-    <title>ChatGPT 桌面端关闭训练仍上传本地代码</title>
-    <link>https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass</link>
-    <guid isPermaLink="false">mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>隐私开关与实际上传行为不一致，企业部署前必须核实数据流向。（社区 · Hacker News · 原题 ChatGPT Desktop uploads local code with training and analytics off）</description>
+    <title>Anthropic 账号邮箱一旦绑定便无法更改</title>
+    <link>https://news.ycombinator.com/item?id=51145835</link>
+    <guid isPermaLink="false">news.ycombinator.com/item-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>账号迁移与合规场景的实操坑，企业采购前需知悉。（社区 · Hacker News · 原题 Tell HN: You can't ever change your Anthropic email）</description>
   </item>
   <item>
-    <title>Grok 5 与 River-1-Base 登场</title>
+    <title>2026 年 LLM 主线：工具循环</title>
+    <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+    <guid isPermaLink="false">simonwillison.net/2027/Jan/1/2026-in-llms-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>Simon Willison 的年度判断，指明 Agent 工程化的核心范式。（博客 · Simon Willison + Hacker News · 原题 2026 in LLMs: The year of tools in a loop）</description>
+  </item>
+  <item>
+    <title>Grok 5 与 River-1-Base 观察</title>
     <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
-    <guid isPermaLink="false">simonwillison.net/2026/Dec/31/grok-5-river-1-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>Simon Willison 拆解新模型能力边界，判断是否值得接入的第一手参考。（博客 · Simon Willison · 原题 Grok 5 and River-1-Base）</description>
+    <guid isPermaLink="false">simonwillison.net/2026/Dec/31/grok-5-river-1-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>快速解读新模型能力边界，判断竞争格局的参考坐标。（博客 · Simon Willison · 原题 Grok 5 and River-1-Base）</description>
   </item>
   <item>
-    <title>agent-sprite-forge：把需求变成 2D 游戏美术</title>
-    <link>https://github.com/0x0funky/agent-sprite-forge</link>
-    <guid isPermaLink="false">github.com/0x0funky/agent-sprite-forge-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>Agent skill 直接产出角色、地图乃至可玩网页游戏，验证技能化工作流。（开源 · GitHub · 原题 0x0funky/agent-sprite-forge）</description>
-  </item>
-  <item>
-    <title>MinerU：复杂文档转 LLM 可用 Markdown/JSON</title>
-    <link>https://github.com/opendatalab/MinerU</link>
-    <guid isPermaLink="false">github.com/opendatalab/MinerU-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>PDF 与 Office 解析是 Agent 流水线瓶颈，开源方案可直接替换自研。（开源 · GitHub · 原题 opendatalab/MinerU）</description>
-  </item>
-  <item>
-    <title>Google AI 2026 年 60 项重大发布汇总</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>一页看清 Google 全年模型与产品节奏，适合做竞品与路线对照。（官方 · Google AI · 原题 60 of our biggest announcements in 2026）</description>
-  </item>
-  <item>
-    <title>Google AI 2026 年 12 月最新进展</title>
-    <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
-    <guid isPermaLink="false">blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>年末集中发布的模型与工具更新，补全年度技术判断的最后一块。（官方 · Google AI · 原题 The latest AI news we announced in December 2026）</description>
-  </item>
-  <item>
-    <title>Agentic Resource Discovery 1.0 与 Banyan</title>
+    <title>Agentic Resource Discovery 1.0 与 Banyan 发布</title>
     <link>https://huggingface.co/blog/agentic-resource-discovery</link>
-    <guid isPermaLink="false">huggingface.co/blog/agentic-resource-discovery-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>给 Agent 接上开放数据源的标准化协议，解决工具发现与接入成本。（博客 · Hugging Face · 原题 Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data）</description>
+    <guid isPermaLink="false">huggingface.co/blog/agentic-resource-discovery-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>为 Agent 接入开放数据提供标准接口，数据侧集成有新路径。（博客 · Hugging Face · 原题 Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data）</description>
   </item>
   <item>
-    <title>Ask HN：Claude 有哪些靠谱替代品</title>
-    <link>https://news.ycombinator.com/item?id=51139409</link>
-    <guid isPermaLink="false">news.ycombinator.com/item-2027-01-01</guid>
-    <pubDate>Fri, 01 Jan 2027 04:25:45 GMT</pubDate>
-    <description>一线用户实测对比，选型或降本时比官方基准更贴近真实体验。（社区 · Hacker News · 原题 Ask HN: Good alternatives to Claude?）</description>
+    <title>DreamOne：纯视频 dreaming 驱动自改进世界-动作模型</title>
+    <link>https://huggingface.co/papers/2612.51192</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.51192-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>探索无标注视频自监督，世界模型训练成本或可大幅下降。（论文 · HF Papers · 原题 DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models）</description>
+  </item>
+  <item>
+    <title>ABForge：从验证目标到受控消融设计的 LLM 实验推理</title>
+    <link>https://huggingface.co/papers/2612.49973</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.49973-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>把科研实验设计变成可评测任务，自动化科研的基准补位。（论文 · HF Papers · 原题 ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design）</description>
+  </item>
+  <item>
+    <title>It Takes Two：用主动与被动接管学习机器人失败回放</title>
+    <link>https://huggingface.co/papers/2612.51119</link>
+    <guid isPermaLink="false">huggingface.co/papers/2612.51119-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>失败数据复用策略，降低机器人学习对成功样本的依赖。（论文 · HF Papers · 原题 It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers）</description>
+  </item>
+  <item>
+    <title>Shannon：面向 Web 与 API 的 AI 渗透测试工具</title>
+    <link>https://github.com/KeygraphHQ/shannon</link>
+    <guid isPermaLink="false">github.com/KeygraphHQ/shannon-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 03:55:20 GMT</pubDate>
+    <description>源码级攻击面分析，安全团队可低成本接入自动化渗透。（开源 · GitHub · 原题 KeygraphHQ/shannon）</description>
   </item>
 </channel>
 </rss>
